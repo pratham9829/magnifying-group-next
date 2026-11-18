@@ -16,6 +16,26 @@ export default function SiteFooter() {
               <span>
                 349, Shopping Centre, Near Jain Mandir, Kota (Raj.) 324007
               </span>
+              <dl style={{"margin": "8px 0 0", "paddingTop": "14px", "borderTop": "1px solid #1C3046", "display": "grid", "gridTemplateColumns": "auto 1fr", "gap": "6px 14px", "fontSize": "13px"}}>
+                <dt style={{"gridColumn": "1 / -1", "color": "#FFFFFF", "fontWeight": "600", "marginBottom": "2px"}}>
+                  Magnifying Solutions Pvt. Ltd.
+                </dt>
+                {[
+                  ["GST No.", "08AAICM6240R1ZT"],
+                  ["CIN", "U72900RJ2013PTC042680"],
+                  ["LEI No.", "9845005A8A677RC78F93"],
+                  ["SAN No.", "8006560058000014"],
+                ].map(([label, value]) => (
+                  <div key={label} style={{"display": "contents"}}>
+                    <dt style={{"color": "#9FB0C2"}}>
+                      {label}
+                    </dt>
+                    <dd style={{"margin": "0", "color": "#E9EEF3", "fontVariantNumeric": "tabular-nums", "wordBreak": "break-all"}}>
+                      {value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
             </div>
             <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"color": "#FFFFFF", "fontWeight": "600"}}>
@@ -26,6 +46,9 @@ export default function SiteFooter() {
               </Link>
               <Link href="/team" style={{"color": "#C5C8CD", "textDecoration": "none"}}>
                 Team
+              </Link>
+              <Link href="/branches" style={{"color": "#C5C8CD", "textDecoration": "none"}}>
+                Our branches
               </Link>
               <Link href="/careers" style={{"color": "#C5C8CD", "textDecoration": "none"}}>
                 Careers

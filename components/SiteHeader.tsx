@@ -76,7 +76,7 @@ const solutionLink: CSSProperties = {
 };
 
 function sectionFor(path: string): Section {
-  if (/^\/(about|team|careers)/.test(path)) return "company";
+  if (/^\/(about|team|careers|branches)/.test(path)) return "company";
   if (/^\/(services|solutions)/.test(path)) return "services";
   if (path.startsWith("/hospitality")) return "hospitality";
   if (path.startsWith("/insights")) return "insights";

@@ -15,6 +15,10 @@ export const companyLinks: NavLink[] = [
     "href": "/team"
   },
   {
+    "name": "Our branches",
+    "href": "/branches"
+  },
+  {
     "name": "Careers",
     "href": "/careers"
   }

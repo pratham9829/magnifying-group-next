@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
+import PartnerLogos from "@/components/PartnerLogos";
 
 export const metadata: Metadata = {
   
@@ -223,6 +224,7 @@ export default function Page() {
           </div>
         </div>
       </section>
+      <PartnerLogos />
       <ContactCta />
     </>
   );
