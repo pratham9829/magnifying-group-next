@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/960px-Wikimedia_Servers-0001_42.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 24px 88px", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -46,12 +46,12 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "96px 24px"}}>
+      <section style={{"padding": "clamp(58px, 7.74vw, 96px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "48px"}}>
           <Link href="/insights/hotel-wifi-planning" data-cat="guide" style={{"display": "flex", "flexWrap": "wrap", "textDecoration": "none", "color": "#FFFFFF", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "overflow": "hidden"}}>
             <div role="img" aria-label="Network technician at a server rack" style={{"flex": "1 1 460px", "minHeight": "320px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Network_server_and_technician.jpg/960px-Network_server_and_technician.jpg') center / cover no-repeat"}}>
             </div>
-            <div style={{"flex": "1 1 420px", "padding": "44px", "display": "flex", "flexDirection": "column", "gap": "14px", "justifyContent": "center"}}>
+            <div style={{"flex": "1 1 420px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "14px", "justifyContent": "center"}}>
               <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
                 Featured · Guide
               </span>
@@ -66,7 +66,7 @@ export default function Page() {
               </span>
             </div>
           </Link>
-          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(320px, 1fr))", "gap": "24px"}}>
+          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(min(100%, 320px), 1fr))", "gap": "24px"}}>
             <Link href="/insights/guest-data-protection" style={{"textDecoration": "none", "color": "#FFFFFF", "display": "flex", "flexDirection": "column", "gap": "14px"}} data-cat="news">
               <div role="img" aria-label="Article image" style={{"aspectRatio": "16 / 10", "borderRadius": "14px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Optic_fiber_cables_03.jpg/960px-Optic_fiber_cables_03.jpg') center / cover no-repeat"}}>
               </div>

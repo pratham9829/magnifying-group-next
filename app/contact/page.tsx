@@ -73,7 +73,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lone_office_worker_%28Unsplash%29.jpg/960px-Lone_office_worker_%28Unsplash%29.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 24px 140px", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(84px, 11.29vw, 140px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -93,13 +93,13 @@ export default function Page() {
           </p>
         </div>
       </section>
-      <section style={{"padding": "0 24px 104px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "-88px auto 0", "display": "flex", "flexWrap": "wrap", "gap": "24px", "alignItems": "flex-start"}}>
-          <form style={{"flex": "999 1 560px", "minWidth": "0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "40px", "boxSizing": "border-box", "display": "flex", "flexDirection": "column", "gap": "18px", "boxShadow": "0 20px 50px rgba(11,25,44,0.12)"}}>
+      <section style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+        <div style={{"maxWidth": "1240px", "margin": "calc(-1 * clamp(48px, 7.1vw, 88px)) auto 0", "display": "flex", "flexWrap": "wrap", "gap": "24px", "alignItems": "flex-start"}}>
+          <form style={{"flex": "999 1 560px", "minWidth": "0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "clamp(22px, 3.23vw, 40px)", "boxSizing": "border-box", "display": "flex", "flexDirection": "column", "gap": "18px", "boxShadow": "0 20px 50px rgba(11,25,44,0.12)"}}>
             <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "28px", "letterSpacing": "-0.01em"}}>
               Send an enquiry
             </h2>
-            <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(220px, 1fr))", "gap": "16px"}}>
+            <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", "gap": "16px"}}>
               <label style={{"display": "flex", "flexDirection": "column", "gap": "6px", "fontSize": "14px", "fontWeight": "500"}}>
                 Full name
                 <input type="text" style={{"border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "12px", "padding": "12px 14px", "minHeight": "44px", "boxSizing": "border-box", "color": "#FFFFFF"}} />
@@ -207,7 +207,7 @@ export default function Page() {
           </aside>
         </div>
       </section>
-      <section aria-labelledby="dept-contacts-heading" style={{"padding": "0 24px 104px"}}>
+      <section aria-labelledby="dept-contacts-heading" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "36px"}}>
           <div style={{"display": "flex", "flexDirection": "column", "gap": "14px", "maxWidth": "720px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
@@ -250,7 +250,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "0 24px 104px"}}>
+      <section style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "14px"}}>
           <div style={{"height": "380px", "borderRadius": "20px", "overflow": "hidden", "background": "#13243B"}}>
             <iframe title="Magnifying Solutions Pvt. Ltd. on Google Maps" src="https://maps.google.com/maps?q=25.1698665,75.8479927&z=18&hl=en&output=embed" style={{"border": "0", "width": "100%", "height": "100%", "display": "block"}} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen>

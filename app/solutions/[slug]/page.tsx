@@ -25,7 +25,7 @@ export default async function SolutionPage({ params }: Params) {
   return (
     <>
       <section style={{ background: `${HERO_OVERLAY}, url('${s.heroImage}') center / cover no-repeat, #08111F`, color: "#FFFFFF" }}>
-        <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "64px 24px 72px", display: "flex", flexDirection: "column", gap: "18px" }}>
+        <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "clamp(35px, 5.16vw, 64px) 24px clamp(40px, 5.81vw, 72px)", display: "flex", flexDirection: "column", gap: "18px" }}>
           <nav aria-label="Breadcrumb" style={{ fontSize: "14px", color: "#9FB0C2", display: "flex", flexWrap: "wrap", gap: "8px" }}>
             <Link href="/" style={{ color: "#C5C8CD" }}>Home</Link>
             <span aria-hidden="true">/</span>
@@ -55,7 +55,7 @@ export default async function SolutionPage({ params }: Params) {
         </div>
       </section>
 
-      <section style={{ padding: "88px 24px 40px" }}>
+      <section style={{ padding: "clamp(53px, 7.1vw, 88px) 24px clamp(22px, 3.23vw, 40px)" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", display: "flex", flexWrap: "wrap", gap: "24px 64px", alignItems: "flex-end" }}>
           <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "12px" }}>
             <span style={{ fontSize: "13px", fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", background: GRAD_BLUE, WebkitBackgroundClip: "text", backgroundClip: "text", WebkitTextFillColor: "transparent" }}>{s.eyebrow}</span>
@@ -65,12 +65,12 @@ export default async function SolutionPage({ params }: Params) {
         </div>
       </section>
 
-      <section style={{ padding: "0 24px 104px" }}>
+      <section style={{ padding: "0 24px clamp(62px, 8.39vw, 104px)" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "24px" }}>
           {s.cards.map((card, i) => (
             <div key={card.name} style={{ display: "flex", flexWrap: "wrap", background: "#102238", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "20px", overflow: "hidden", flexDirection: i % 2 ? "row-reverse" : "row" }}>
               <div role="img" aria-label={`${card.name} — ${s.title}`} style={{ flex: "1 1 340px", minHeight: "260px", background: `#102238 url('${card.image}') center / cover no-repeat` }} />
-              <div style={{ flex: "999 1 480px", minWidth: 0, padding: "40px", display: "flex", flexDirection: "column", gap: "14px", justifyContent: "center" }}>
+              <div style={{ flex: "999 1 480px", minWidth: 0, padding: "clamp(22px, 3.23vw, 40px)", display: "flex", flexDirection: "column", gap: "14px", justifyContent: "center" }}>
                 <span style={{ fontWeight: 700, color: "#5CB0E9", fontSize: "15px" }}>{String(i + 1).padStart(2, "0")}</span>
                 <span style={{ fontWeight: 700, fontSize: "34px", letterSpacing: "-0.02em", lineHeight: 1.05 }}>{card.name}</span>
                 <span style={{ fontWeight: 500, fontSize: "20px", color: "#C5C8CD" }}>{card.tagline}</span>
@@ -84,10 +84,10 @@ export default async function SolutionPage({ params }: Params) {
         </div>
       </section>
 
-      <section style={{ background: "#08111F", color: "#FFFFFF", padding: "88px 24px" }}>
+      <section style={{ background: "#08111F", color: "#FFFFFF", padding: "clamp(53px, 7.1vw, 88px) 24px" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "28px" }}>
           <h2 style={{ margin: 0, fontSize: "32px", letterSpacing: "-0.02em" }}>Related solutions</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "16px" }}>
             {s.related.map((r) => (
               <Link key={r.href} href={r.href} style={{ background: "#102238", border: "1px solid #1F3650", borderRadius: "14px", padding: "24px", textDecoration: "none", color: "#FFFFFF", display: "flex", flexDirection: "column", gap: "10px", minHeight: "130px", boxSizing: "border-box" }}>
                 <span style={{ fontWeight: 600, fontSize: "20px" }}>{r.name}</span>

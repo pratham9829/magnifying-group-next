@@ -75,6 +75,37 @@ const solutionLink: CSSProperties = {
   gap: "10px",
 };
 
+// mobile menu styles
+const mRow: CSSProperties = {
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "space-between",
+  width: "100%",
+  minHeight: "52px",
+  padding: "12px 4px",
+  boxSizing: "border-box",
+  background: "transparent",
+  border: 0,
+  borderBottom: "1px solid #1C3046",
+  color: "#FFFFFF",
+  font: "inherit",
+  fontSize: "17px",
+  fontWeight: 600,
+  textDecoration: "none",
+  cursor: "pointer",
+  textAlign: "left",
+};
+const mSubLink: CSSProperties = {
+  display: "flex",
+  alignItems: "center",
+  minHeight: "44px",
+  padding: "8px 16px",
+  boxSizing: "border-box",
+  color: "#C5C8CD",
+  fontSize: "15px",
+  textDecoration: "none",
+};
+
 function sectionFor(path: string): Section {
   if (/^\/(about|team|careers|branches)/.test(path)) return "company";
   if (/^\/(services|solutions)/.test(path)) return "services";
@@ -89,8 +120,17 @@ function Chevron({ open }: { open: boolean }) {
   return (
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4"
       strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"
-      style={{ transform: open ? "rotate(180deg)" : undefined, transition: "transform 0.2s" }}>
+      style={{ transform: open ? "rotate(180deg)" : undefined, transition: "transform 0.2s", flexShrink: 0 }}>
       <path d="M6 9l6 6 6-6" />
+    </svg>
+  );
+}
+
+function MenuIcon({ open }: { open: boolean }) {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"
+      strokeLinecap="round" aria-hidden="true">
+      {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
     </svg>
   );
 }
@@ -99,12 +139,18 @@ export default function SiteHeader() {
   const pathname = usePathname() || "/";
   const [open, setOpen] = useState<Menu>(null);
   const [svc, setSvc] = useState(0);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileSection, setMobileSection] = useState<Menu>(null);
   const active = sectionFor(pathname);
 
   // close menus when navigating
-  useEffect(() => setOpen(null), [pathname]);
+  useEffect(() => {
+    setOpen(null);
+    setMobileOpen(false);
+    setMobileSection(null);
+  }, [pathname]);
 
-  // close on outside click / Escape
+  // close desktop dropdowns on outside click / Escape
   useEffect(() => {
     if (!open) return;
     const close = () => setOpen(null);
@@ -117,11 +163,21 @@ export default function SiteHeader() {
     };
   }, [open]);
 
+  // close mobile menu on Escape
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMobileOpen(false);
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [mobileOpen]);
+
   const toggle = (m: Exclude<Menu, null>) => (e: MouseEvent) => {
     e.stopPropagation();
     setSvc(0);
     setOpen((cur) => (cur === m ? null : m));
   };
+  const toggleMobileSection = (m: Exclude<Menu, null>) =>
+    setMobileSection((cur) => (cur === m ? null : m));
   const itemStyle = (s: Section): CSSProperties => ({
     ...navItem,
     borderBottom: `2px solid ${active === s ? BLUE : "transparent"}`,
@@ -134,8 +190,8 @@ export default function SiteHeader() {
     <div style={{ width: "100%", color: "#FFFFFF", position: "relative", zIndex: 50 }}>
       <div style={{ background: "#08111F", color: "#C5C8CD", fontSize: "13px" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "10px 24px", display: "flex", flexWrap: "wrap", gap: "8px 24px", justifyContent: "space-between", alignItems: "center" }}>
-          <span>Kota, Rajasthan · Serving hotels &amp; enterprises across India</span>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "20px" }}>
+          <span className="mg-topbar-tagline">Kota, Rajasthan · Serving hotels &amp; enterprises across India</span>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 20px" }}>
             <a href="tel:+919252252525" style={{ color: "#E9EEF3", textDecoration: "none" }}>+91 92522 52525</a>
             <a href="mailto:info@magnifyinggroup.com" style={{ color: "#E9EEF3", textDecoration: "none" }}>info@magnifyinggroup.com</a>
           </div>
@@ -143,13 +199,13 @@ export default function SiteHeader() {
       </div>
 
       <header style={{ background: "#08111F", borderBottom: "1px solid #1C3046" }}>
-        <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", flexWrap: "wrap", gap: "16px 32px", alignItems: "center", justifyContent: "space-between" }}>
-          <Link href="/" style={{ display: "flex", alignItems: "center", gap: "12px", textDecoration: "none", color: "#FFFFFF" }}>
+        <div className="mg-header-row" style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", gap: "16px 32px", alignItems: "center", justifyContent: "space-between" }}>
+          <Link href="/" style={{ display: "flex", alignItems: "center", gap: "12px", textDecoration: "none", color: "#FFFFFF", flexShrink: 0 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/site/logo.png" alt="Magnifying Group" width={188} height={44} style={{ display: "block", height: "44px", width: "auto" }} />
+            <img className="mg-logo" src="/images/site/logo.png" alt="Magnifying Group" width={188} height={44} style={{ display: "block", height: "44px", width: "auto" }} />
           </Link>
 
-          <nav aria-label="Main" style={{ display: "flex", flexWrap: "wrap", gap: "4px 22px", fontSize: "15px", fontWeight: 500, alignItems: "center" }}>
+          <nav aria-label="Main" className="mg-desktop-only" style={{ gap: "4px 22px", fontSize: "15px", fontWeight: 500, alignItems: "center" }}>
             <button type="button" aria-expanded={open === "company"} onClick={toggle("company")} style={itemStyle("company")}>
               Company<Chevron open={open === "company"} />
             </button>
@@ -164,13 +220,72 @@ export default function SiteHeader() {
             <Link href="/contact" aria-current={active === "contact" ? "page" : undefined} style={itemStyle("contact")}>Contact</Link>
           </nav>
 
-          <Link href="/contact" style={{ background: GRAD_PRIMARY, color: "#FFFFFF", textDecoration: "none", fontWeight: 600, fontSize: "15px", padding: "12px 20px", borderRadius: "12px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>
+          <Link href="/contact" className="mg-desktop-only" style={{ background: GRAD_PRIMARY, color: "#FFFFFF", textDecoration: "none", fontWeight: 600, fontSize: "15px", padding: "12px 20px", borderRadius: "12px", minHeight: "44px", boxSizing: "border-box", alignItems: "center" }}>
             Get a free quote
           </Link>
+
+          <button
+            type="button"
+            className="mg-mobile-only"
+            aria-expanded={mobileOpen}
+            aria-controls="mg-mobile-menu"
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            onClick={() => setMobileOpen((v) => !v)}
+            style={{ width: "48px", height: "48px", borderRadius: "12px", border: "1px solid #1C3046", background: "#102238", color: "#FFFFFF", alignItems: "center", justifyContent: "center", cursor: "pointer", flexShrink: 0 }}
+          >
+            <MenuIcon open={mobileOpen} />
+          </button>
         </div>
+
+        {mobileOpen && (
+          <nav id="mg-mobile-menu" aria-label="Mobile" className="mg-mobile-only" style={{ flexDirection: "column", padding: "4px 20px 24px", borderTop: "1px solid #1C3046", background: "#08111F", maxHeight: "calc(100vh - 140px)", overflowY: "auto" }}>
+            <button type="button" aria-expanded={mobileSection === "company"} onClick={() => toggleMobileSection("company")} style={{ ...mRow, color: active === "company" ? BLUE : "#FFFFFF" }}>
+              Company<Chevron open={mobileSection === "company"} />
+            </button>
+            {mobileSection === "company" && (
+              <div style={{ display: "flex", flexDirection: "column", padding: "6px 0", borderBottom: "1px solid #1C3046" }}>
+                {companyLinks.map((l) => (
+                  <Link key={l.name} href={l.href} style={mSubLink}>{l.name}</Link>
+                ))}
+              </div>
+            )}
+
+            <button type="button" aria-expanded={mobileSection === "services"} onClick={() => toggleMobileSection("services")} style={{ ...mRow, color: active === "services" ? BLUE : "#FFFFFF" }}>
+              Services<Chevron open={mobileSection === "services"} />
+            </button>
+            {mobileSection === "services" && (
+              <div style={{ display: "flex", flexDirection: "column", padding: "6px 0", borderBottom: "1px solid #1C3046" }}>
+                <Link href="/services" style={{ ...mSubLink, color: "#FFFFFF", fontWeight: 600 }}>All services</Link>
+                {services.map((s) => (
+                  <Link key={s.href} href={s.href} style={mSubLink}>{s.name}</Link>
+                ))}
+              </div>
+            )}
+
+            <Link href="/hospitality" style={{ ...mRow, color: active === "hospitality" ? BLUE : "#FFFFFF" }}>Hospitality</Link>
+
+            <button type="button" aria-expanded={mobileSection === "insights"} onClick={() => toggleMobileSection("insights")} style={{ ...mRow, color: active === "insights" ? BLUE : "#FFFFFF" }}>
+              Insights<Chevron open={mobileSection === "insights"} />
+            </button>
+            {mobileSection === "insights" && (
+              <div style={{ display: "flex", flexDirection: "column", padding: "6px 0", borderBottom: "1px solid #1C3046" }}>
+                {insightsLinks.map((l) => (
+                  <Link key={l.name} href={l.href} style={mSubLink}>{l.name}</Link>
+                ))}
+              </div>
+            )}
+
+            <Link href="/faqs" style={{ ...mRow, color: active === "faqs" ? BLUE : "#FFFFFF" }}>FAQs</Link>
+            <Link href="/contact" style={{ ...mRow, color: active === "contact" ? BLUE : "#FFFFFF" }}>Contact</Link>
+
+            <Link href="/contact" style={{ marginTop: "20px", background: GRAD_PRIMARY, color: "#FFFFFF", textDecoration: "none", fontWeight: 600, fontSize: "16px", padding: "14px 20px", borderRadius: "12px", minHeight: "48px", boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              Get a free quote
+            </Link>
+          </nav>
+        )}
       </header>
 
-      <div style={{ position: "relative", maxWidth: "1240px", margin: "0 auto" }}>
+      <div className="mg-desktop-only" style={{ position: "relative", maxWidth: "1240px", margin: "0 auto" }}>
         {open === "company" && (
           <div onClick={stop} style={{ ...panelBox, left: "270px" }}>
             {companyLinks.map((l) => (

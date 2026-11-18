@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Taj_Lake_Palace_Udaipur_from_City_Palace.jpg/960px-Taj_Lake_Palace_Udaipur_from_City_Palace.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 24px 88px", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -39,7 +39,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "104px 24px"}}>
+      <section style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "44px"}}>
           <div style={{"display": "flex", "flexDirection": "column", "gap": "14px", "maxWidth": "760px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
@@ -151,12 +151,12 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"background": "#08111F", "color": "#FFFFFF", "padding": "104px 24px"}}>
+      <section style={{"background": "#08111F", "color": "#FFFFFF", "padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "40px"}}>
           <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em", "maxWidth": "760px"}}>
             Built for every kind of property.
           </h2>
-          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(280px, 1fr))", "gap": "20px"}}>
+          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", "gap": "20px"}}>
             <div style={{"background": "#102238", "border": "1px solid #1F3650", "borderRadius": "18px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
               <div role="img" aria-label="Business hotel" style={{"height": "180px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://upload.wikimedia.org/wikipedia/commons/1/1e/Trident_Hotel_Guragon_India_%2814561879156%29.jpg') center / cover no-repeat"}}>
               </div>
@@ -196,7 +196,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "104px 24px"}}>
+      <section style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "flex-start"}}>
           <div style={{"flex": "1 1 400px", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>

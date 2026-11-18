@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://upload.wikimedia.org/wikipedia/commons/1/12/Rack_in_wmf_sf_office.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 24px 88px", "display": "flex", "flexWrap": "wrap", "gap": "32px", "alignItems": "flex-end", "justifyContent": "space-between"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexWrap": "wrap", "gap": "32px", "alignItems": "flex-end", "justifyContent": "space-between"}}>
           <div style={{"flex": "999 1 560px", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
             <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
               <Link href="/" style={{"color": "#C5C8CD"}}>
@@ -36,7 +36,7 @@ export default function Page() {
           </Link>
         </div>
       </section>
-      <section style={{"padding": "96px 24px"}}>
+      <section style={{"padding": "clamp(58px, 7.74vw, 96px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "72px"}}>
           <div style={{"display": "flex", "flexWrap": "wrap", "gap": "32px"}}>
             <div style={{"flex": "1 1 280px", "display": "flex", "flexDirection": "column", "gap": "12px"}}>
@@ -50,7 +50,7 @@ export default function Page() {
                 The backbone: wiring, servers, networks and the power behind them.
               </p>
             </div>
-            <div style={{"flex": "999 1 640px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(260px, 1fr))", "gap": "16px"}}>
+            <div style={{"flex": "999 1 640px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", "gap": "16px"}}>
               <Link href="/services/it-infrastructure" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "padding": "26px", "textDecoration": "none", "color": "#FFFFFF", "display": "flex", "flexDirection": "column", "gap": "12px", "minHeight": "220px", "boxSizing": "border-box"}}>
                 <span style={{"width": "44px", "height": "44px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -133,7 +133,7 @@ export default function Page() {
                 Protecting people, property and data — physical and digital.
               </p>
             </div>
-            <div style={{"flex": "999 1 640px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(260px, 1fr))", "gap": "16px"}}>
+            <div style={{"flex": "999 1 640px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", "gap": "16px"}}>
               <Link href="/services/cybersecurity" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "padding": "26px", "textDecoration": "none", "color": "#FFFFFF", "display": "flex", "flexDirection": "column", "gap": "12px", "minHeight": "220px", "boxSizing": "border-box"}}>
                 <span style={{"width": "44px", "height": "44px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -199,7 +199,7 @@ export default function Page() {
                 Software, specialist hospitality setups and expert guidance.
               </p>
             </div>
-            <div style={{"flex": "999 1 640px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(260px, 1fr))", "gap": "16px"}}>
+            <div style={{"flex": "999 1 640px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", "gap": "16px"}}>
               <Link href="/services/software-web" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "padding": "26px", "textDecoration": "none", "color": "#FFFFFF", "display": "flex", "flexDirection": "column", "gap": "12px", "minHeight": "220px", "boxSizing": "border-box"}}>
                 <span style={{"width": "44px", "height": "44px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -255,12 +255,12 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"background": "#102238", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "padding": "72px 24px"}}>
+      <section style={{"background": "#102238", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "padding": "clamp(40px, 5.81vw, 72px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "28px"}}>
           <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
             Brands we work with
           </span>
-          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(150px, 1fr))", "gap": "12px"}}>
+          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(min(100%, 150px), 1fr))", "gap": "12px"}}>
             <div style={{"height": "72px", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "10px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "18px", "color": "#FFFFFF"}}>
               Dell
             </div>

@@ -4,8 +4,8 @@ export const metadata: Metadata = { title: "Image credits — Magnifying Group" 
 
 export default function Page() {
   return (
-    <section style={{ padding: "24px 0 64px" }}>
-      <div style={{"maxWidth": "960px", "margin": "0 auto", "padding": "56px 24px"}}>
+    <section style={{ padding: "24px 0 clamp(35px, 5.16vw, 64px)" }}>
+      <div style={{"maxWidth": "960px", "margin": "0 auto", "padding": "clamp(31px, 4.52vw, 56px) 24px"}}>
         <h1 style={{"fontFamily": "'Space Grotesk',sans-serif", "fontSize": "40px", "letterSpacing": "-0.02em", "margin": "0 0 12px"}}>
           Image credits
         </h1>

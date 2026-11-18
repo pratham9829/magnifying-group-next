@@ -21,6 +21,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body>
         <div
+          id="mg-root"
           style={{
             width: "100%",
             background: "#0B192C",

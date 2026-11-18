@@ -2,7 +2,7 @@ import { partners } from "@/data/partners";
 
 export default function PartnerLogos() {
   return (
-    <section id="partners" aria-labelledby="partners-heading" style={{ padding: "0 24px 104px" }}>
+    <section id="partners" aria-labelledby="partners-heading" style={{ padding: "0 24px clamp(62px, 8.39vw, 104px)" }}>
       <div style={{ maxWidth: "1240px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "36px" }}>
         <div style={{ display: "flex", flexDirection: "column", gap: "14px", maxWidth: "720px" }}>
           <span style={{ fontSize: "13px", fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", background: "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", WebkitBackgroundClip: "text", backgroundClip: "text", WebkitTextFillColor: "transparent" }}>

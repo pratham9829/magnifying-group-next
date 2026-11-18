@@ -20,7 +20,7 @@ export default function FaqItem({ question, answer, defaultOpen = false }: { que
           {open ? "−" : "+"}
         </span>
       </button>
-      {open && <p style={{ margin: 0, padding: "0 56px 26px 0", color: "#C5C8CD", fontSize: "16px" }}>{answer}</p>}
+      {open && <p style={{ margin: 0, padding: "0 clamp(31px, 4.52vw, 56px) 26px 0", color: "#C5C8CD", fontSize: "16px" }}>{answer}</p>}
     </>
   );
 }

@@ -1,11 +1,92 @@
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
   background: #0b192c;
   color: #c5c8cd;
+  overflow-x: hidden;
+}
+
+/* Never let a single element push the page wider than the screen. */
+#mg-root {
+  overflow-x: clip;
+}
+
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+}
+
+/* Long emails / URLs wrap instead of overflowing. */
+a,
+address,
+dd {
+  overflow-wrap: anywhere;
+}
+
+/* Form fields: readable, dark background, 16px so iOS doesn't zoom on focus. */
+input,
+select,
+textarea {
+  font: inherit;
+  font-size: 16px;
+  max-width: 100%;
+}
+
+input,
+textarea {
+  background: #0b192c;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #5cb0e9;
+  outline-offset: 1px;
+}
+
+/* ---------- Header: desktop vs mobile ---------- */
+.mg-mobile-only {
+  display: none;
+}
+
+.mg-desktop-only {
+  display: flex;
+}
+
+a.mg-desktop-only {
+  display: inline-flex;
+}
+
+@media (max-width: 1023px) {
+  .mg-desktop-only,
+  a.mg-desktop-only {
+    display: none !important;
+  }
+
+  .mg-mobile-only {
+    display: flex;
+  }
+
+  .mg-header-row {
+    padding: 14px 20px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .mg-topbar-tagline {
+    display: none;
+  }
+
+  .mg-logo {
+    height: 38px !important;
+  }
 }
 
 a {

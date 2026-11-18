@@ -58,7 +58,7 @@ export default function Page() {
   return (
     <>
       <section style={{ background: "linear-gradient(100deg, rgba(11,25,44,0.97) 0%, rgba(11,25,44,0.9) 60%, rgba(11,25,44,0.8) 100%), #08111F", color: "#FFFFFF" }}>
-        <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "72px 24px 88px", display: "flex", flexDirection: "column", gap: "22px" }}>
+        <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", display: "flex", flexDirection: "column", gap: "22px" }}>
           <nav aria-label="Breadcrumb" style={{ fontSize: "14px", color: "#9FB0C2", display: "flex", gap: "8px" }}>
             <Link href="/" style={{ color: "#C5C8CD" }}>Home</Link>
             <span aria-hidden="true">/</span>
@@ -73,7 +73,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section aria-label="Branch locations" style={{ padding: "0 24px 104px" }}>
+      <section aria-label="Branch locations" style={{ padding: "0 24px clamp(62px, 8.39vw, 104px)" }}>
         <div style={{ maxWidth: "1240px", margin: "-44px auto 0", display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))", gap: "20px" }}>
           {branches.map((b) => (
             <article key={b.type + b.name} style={{ background: "#102238", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "20px", overflow: "hidden", display: "flex", flexDirection: "column" }}>

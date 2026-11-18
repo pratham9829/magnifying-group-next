@@ -50,7 +50,7 @@ export default async function ArticlePage({ params }: Params) {
   return (
     <>
       <section style={{ background: `linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.86) 55%, rgba(11,25,44,0.6) 100%), url('${a.image}') center / cover no-repeat, #08111F`, color: "#FFFFFF" }}>
-        <div style={{ maxWidth: "900px", margin: "0 auto", padding: "72px 24px 80px", display: "flex", flexDirection: "column", gap: "20px" }}>
+        <div style={{ maxWidth: "900px", margin: "0 auto", padding: "clamp(40px, 5.81vw, 72px) 24px clamp(44px, 6.45vw, 80px)", display: "flex", flexDirection: "column", gap: "20px" }}>
           <nav aria-label="Breadcrumb" style={{ fontSize: "14px", color: "#9FB0C2", display: "flex", flexWrap: "wrap", gap: "8px" }}>
             <Link href="/" style={{ color: "#C5C8CD" }}>Home</Link>
             <span aria-hidden="true">/</span>
@@ -67,7 +67,7 @@ export default async function ArticlePage({ params }: Params) {
         </div>
       </section>
 
-      <article style={{ padding: "72px 24px 32px" }}>
+      <article style={{ padding: "clamp(40px, 5.81vw, 72px) 24px 32px" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "18px" }}>
           {a.body.map(renderBlock)}
           <div style={{ marginTop: "40px", background: "#08111F", color: "#FFFFFF", borderRadius: "16px", padding: "32px", display: "flex", flexWrap: "wrap", gap: "16px 24px", alignItems: "center", justifyContent: "space-between" }}>
@@ -80,10 +80,10 @@ export default async function ArticlePage({ params }: Params) {
         </div>
       </article>
 
-      <section style={{ padding: "56px 24px 96px" }}>
+      <section style={{ padding: "clamp(31px, 4.52vw, 56px) 24px clamp(58px, 7.74vw, 96px)" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "24px" }}>
           <h2 style={{ margin: 0, fontSize: "30px", letterSpacing: "-0.02em" }}>More insights</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "20px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 280px), 1fr))", gap: "20px" }}>
             {related.map((r) => (
               <Link key={r.slug} href={`/insights/${r.slug}`} style={{ textDecoration: "none", color: "#FFFFFF", background: "#102238", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "16px", overflow: "hidden", display: "flex", flexDirection: "column" }}>
                 <div role="img" aria-label={r.title} style={{ aspectRatio: "16 / 9", background: `#13243B url('${r.image}') center / cover no-repeat` }} />

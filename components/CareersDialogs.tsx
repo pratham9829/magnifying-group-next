@@ -122,7 +122,7 @@ export default function CareersDialogs() {
             <button type="button" aria-label="Close" style={closeBtn} onClick={() => applyRef.current?.close()}>×</button>
           </div>
 
-          <div style={{ padding: "24px 26px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
+          <div style={{ padding: "24px 26px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "16px" }}>
             <label style={label}><span>Full name<Star /></span><input name="fullname" required placeholder="Your full name" style={input} /></label>
             <label style={label}><span>Email<Star /></span><input name="email" type="email" required placeholder="you@example.com" style={input} /></label>
             <label style={label}><span>Phone<Star /></span><input name="phone" type="tel" required pattern="[0-9+()\-\s]{8,}" placeholder="+91 98765 43210" style={input} /></label>

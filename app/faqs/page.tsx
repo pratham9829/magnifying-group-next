@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Working_on_a_laptop_while_enjoying_a_cup_of_coffee_at_home.jpg/960px-Working_on_a_laptop_while_enjoying_a_cup_of_coffee_at_home.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 24px 88px", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -32,7 +32,7 @@ export default function Page() {
           </p>
         </div>
       </section>
-      <section style={{"padding": "96px 24px"}}>
+      <section style={{"padding": "clamp(58px, 7.74vw, 96px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "flex-start"}}>
           <div style={{"flex": "999 1 560px", "minWidth": "0", "display": "flex", "flexDirection": "column", "borderTop": "1px solid rgba(255,255,255,0.1)"}}>
             <div style={{"borderBottom": "1px solid rgba(255,255,255,0.1)"}}>

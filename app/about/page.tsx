@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Top_Workspace_Office.jpg/960px-Top_Workspace_Office.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 24px 88px", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -34,7 +34,7 @@ export default function Page() {
         </div>
       </section>
       <section style={{"padding": "0 24px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "-44px auto 0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(200px, 1fr))"}}>
+        <div style={{"maxWidth": "1240px", "margin": "-44px auto 0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 200px), 1fr))"}}>
           <div style={{"padding": "28px", "borderRight": "1px solid rgba(255,255,255,0.1)", "display": "flex", "flexDirection": "column", "gap": "4px"}}>
             <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "40px", "letterSpacing": "-0.02em"}}>
               2013
@@ -69,7 +69,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "104px 24px"}}>
+      <section style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "56px"}}>
           <div style={{"flex": "1 1 420px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
@@ -89,9 +89,9 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "0 24px 104px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(320px, 1fr))", "gap": "20px"}}>
-          <div style={{"background": "#08111F", "color": "#FFFFFF", "borderRadius": "20px", "padding": "44px", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
+      <section style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+        <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", "gap": "20px"}}>
+          <div style={{"background": "#08111F", "color": "#FFFFFF", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Vision
             </span>
@@ -99,7 +99,7 @@ export default function Page() {
               To be the most trusted technology partner for hospitality in India — where every guest stay runs on infrastructure that simply works.
             </p>
           </div>
-          <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "44px", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
+          <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Mission
             </span>
@@ -109,7 +109,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"background": "#102238", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "padding": "104px 24px"}}>
+      <section style={{"background": "#102238", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "44px"}}>
           <div style={{"display": "flex", "flexDirection": "column", "gap": "14px", "maxWidth": "720px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
@@ -119,7 +119,7 @@ export default function Page() {
               What we hold ourselves to.
             </h2>
           </div>
-          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(300px, 1fr))", "gap": "0", "borderTop": "1px solid rgba(255,255,255,0.1)"}}>
+          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", "gap": "0", "borderTop": "1px solid rgba(255,255,255,0.1)"}}>
             <div style={{"padding": "28px 28px 28px 0", "borderBottom": "1px solid rgba(255,255,255,0.1)", "display": "flex", "gap": "18px"}}>
               <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "color": "#5CB0E9", "fontSize": "16px", "paddingTop": "3px"}}>
                 01
@@ -201,7 +201,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "104px 24px"}}>
+      <section style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "center"}}>
           <div role="img" aria-label="Gaurav Jain, Founder & Director" style={{"flex": "0 0 auto", "width": "260px", "height": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/site/founder.png') center / contain no-repeat"}}>
           </div>
