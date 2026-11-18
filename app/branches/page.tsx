@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
 
@@ -29,7 +29,7 @@ const branches: Branch[] = [
     name: "Godrej Inspired Hub",
     address: ["36-B, Mahaveer Nagar-II,", "Kota (Raj.) 324005"],
     phones: ["7374006428"],
-    logo: { src: "/images/partners/godrej.svg", alt: "Godrej", plate: "light" },
+    logo: { src: "/images/partners/godrej.png", alt: "Godrej", plate: "light" },
   },
   {
     type: "Factory",
