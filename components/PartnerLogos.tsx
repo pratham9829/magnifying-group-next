@@ -17,15 +17,9 @@ export default function PartnerLogos() {
         </div>
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 150px), 1fr))", gap: "12px" }}>
           {partners.map((p) => (
-            <li key={p.name} style={{ height: "88px", background: "#FFFFFF", borderRadius: "12px", padding: "16px 20px", boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              {p.logo ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={p.logo} alt={p.name} loading="lazy" style={{ display: "block", maxWidth: "100%", maxHeight: "44px", width: "auto", height: "auto", objectFit: "contain" }} />
-              ) : (
-                <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: "20px", letterSpacing: "-0.01em", color: p.color ?? "#0B192C", textAlign: "center", lineHeight: 1.1 }}>
-                  {p.name}
-                </span>
-              )}
+            <li key={p.name} title={p.name} style={{ height: "96px", background: "#FFFFFF", borderRadius: "12px", padding: "12px 16px", boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.logo} alt={p.name} loading="lazy" style={{ display: "block", maxWidth: "100%", maxHeight: "56px", width: "auto", height: "auto", objectFit: "contain" }} />
             </li>
           ))}
         </ul>
