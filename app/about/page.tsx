@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
 
 export const metadata: Metadata = {
+  
   title: "About — Magnifying Group",
   description: "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
 };
