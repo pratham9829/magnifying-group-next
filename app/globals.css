@@ -560,26 +560,6 @@ dialog textarea:focus {
     border-radius: 20px 20px 0 0 !important;
   }
 
-  /* Footer: brand block full width, link columns side by side */
-  .mg-footer-cols {
-    display: grid !important;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 16px !important;
-  }
-
-  .mg-footer-cols > :first-child {
-    grid-column: 1 / -1;
-    max-width: none !important;
-  }
-
-  .mg-footer-cols > :not(:first-child) { gap: 0 !important; }
-
-  .mg-footer-cols > :not(:first-child) a {
-    display: flex;
-    align-items: center;
-    min-height: 40px;
-  }
-
   /* Sticky Call / Quote bar */
   .mg-action-bar {
     display: flex;
@@ -653,20 +633,228 @@ dialog textarea:focus {
     letter-spacing: 0.08em !important;
     padding: 7px 12px !important;
   }
+}
 
-  /* Contact column gets a full row so the email never breaks mid-word */
-  .mg-footer-cols > :last-child {
-    grid-column: 1 / -1;
-    flex-direction: row !important;
-    flex-wrap: wrap;
-    column-gap: 20px !important;
+/* ---------- Footer ---------- */
+.mg-foot-brand {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.mg-foot-reg {
+  margin: 8px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #1c3046;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  font-size: 13px;
+}
+
+.mg-foot-reg dt { color: #9fb0c2; }
+
+.mg-foot-reg .mg-foot-reg-title {
+  grid-column: 1 / -1;
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.mg-foot-reg dd {
+  margin: 0;
+  color: #e9eef3;
+  font-variant-numeric: tabular-nums;
+  word-break: break-all;
+}
+
+.mg-foot-creds-label {
+  color: #9fb0c2;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-right: 8px;
+}
+
+.mg-foot-chip {
+  border: 1px solid #3c5a78;
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: #e9eef3;
+}
+
+.mg-foot-mobile { display: none; }
+
+@media (max-width: 640px) {
+  .mg-foot { padding-bottom: 24px !important; }
+  .mg-foot-inner { gap: 28px !important; }
+  .mg-foot-desktop { display: none !important; }
+
+  .mg-foot-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
   }
 
-  .mg-footer-cols > :last-child > :first-child {
-    flex-basis: 100%;
+  .mg-foot-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
 
-  .mg-footer-cols > :last-child a {
+  .mg-foot-intro p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  /* Call / email as big tap targets */
+  .mg-foot-quick {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .mg-foot-quick-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 60px;
+    padding: 10px 16px;
+    box-sizing: border-box;
+    border: 1px solid #1f3650;
+    border-radius: 14px;
+    background: #0d1b2e;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
     overflow-wrap: normal;
   }
+
+  .mg-foot-quick-btn > svg {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    padding: 9px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: var(--mg-grad, linear-gradient(270deg, #fa5674 0%, #6065d4 100%));
+    color: #ffffff;
+  }
+
+  .mg-foot-quick-btn > span {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .mg-foot-quick-btn small {
+    color: #9fb0c2;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .mg-foot-quick-btn:active { background: #132840; }
+
+  .mg-foot-address {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 4px 2px 0;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .mg-foot-address > svg {
+    flex: 0 0 auto;
+    margin-top: 1px;
+    color: #9fb0c2;
+  }
+
+  /* Accordions */
+  .mg-foot-acc { border-top: 1px solid #1c3046; }
+
+  .mg-foot-acc details { border-bottom: 1px solid #1c3046; }
+
+  .mg-foot-acc summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 54px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .mg-foot-acc summary::-webkit-details-marker { display: none; }
+
+  .mg-foot-acc summary:focus-visible {
+    outline: 2px solid #5cb0e9;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .mg-foot-chev {
+    color: #9fb0c2;
+    transition: transform 0.2s ease;
+  }
+
+  .mg-foot-acc details[open] .mg-foot-chev { transform: rotate(180deg); }
+
+  .mg-foot-acc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 12px;
+  }
+
+  .mg-foot-acc li a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: #c5c8cd;
+    font-size: 15px;
+    text-decoration: none;
+  }
+
+  .mg-foot-acc .mg-foot-reg {
+    margin: 0;
+    padding: 0 0 16px;
+    border-top: 0;
+  }
+
+  .mg-foot-acc .mg-foot-reg-title { display: none; }
+
+  /* Credentials: compact chips */
+  .mg-foot-creds { gap: 8px !important; }
+
+  .mg-foot-creds-label {
+    flex-basis: 100%;
+    margin: 0 0 2px;
+    font-size: 11px;
+  }
+
+  .mg-foot-chip {
+    padding: 6px 10px;
+    font-size: 12.5px;
+    border-radius: 999px;
+  }
+
+  .mg-foot-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px !important;
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mg-foot-chev { transition: none; }
 }
