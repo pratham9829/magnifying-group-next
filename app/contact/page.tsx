@@ -17,6 +17,7 @@ const departments: Department[] = [
     contacts: [
       { phone: "7374006421" },
       { phone: "7374006440" },
+      
       { phone: "8000197997", role: "Office" },
     ],
   },
