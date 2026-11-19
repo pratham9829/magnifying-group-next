@@ -6,7 +6,7 @@ import { clients, sectors, sectorBlurb, initialsOf, type Client } from "@/data/c
 export const metadata: Metadata = {
   title: "Our Work — Magnifying Group",
   description:
-    "Clients who trust Magnifying Group for electronics and IT infrastructure: DCM Shriram, NFC Rawatbhata, SBI, Government College Bundi, Radhika Vilas, Country Inn and more.",
+    "Clients who trust Magnifying Group for electronics and IT infrastructure: DCM Shriram, NFC Rawatbhata, SBI, Government Medical College Bundi, Radhika Vilas, Country Inn and more.",
 };
 
 const H2 = { margin: 0, fontFamily: "'Space Grotesk', sans-serif", fontWeight: 600, fontSize: "clamp(28px, 3.2vw, 36px)", letterSpacing: "-0.02em" } as const;
@@ -22,7 +22,7 @@ const delivered = [
   { title: "Installation & AMC", text: "On-site installation, testing and annual maintenance support." },
 ];
 
-function ClientLogo({ c, size = 72 }: { c: Client; size?: number }) {
+function ClientLogo({ c, size = 96 }: { c: Client; size?: number }) {
   if (c.logo) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
@@ -94,7 +94,7 @@ export default function Page() {
           <ul className="mg-snap" style={{ margin: 0, padding: 0, listStyle: "none", display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 260px), 1fr))", gap: "20px" }}>
             {clients.map((c) => (
               <li key={c.name} style={{ ...card, overflow: "hidden", display: "flex", flexDirection: "column" }}>
-                <div style={{ height: "140px", background: c.logo ? "#FFFFFF" : "#0B192C", borderBottom: "1px solid rgba(255,255,255,0.1)", display: "flex", alignItems: "center", justifyContent: "center", padding: "20px", boxSizing: "border-box" }}>
+                <div style={{ height: "140px", background: c.logo ? (c.plate ?? "#FFFFFF") : "#0B192C", borderBottom: "1px solid rgba(255,255,255,0.1)", display: "flex", alignItems: "center", justifyContent: "center", padding: "20px", boxSizing: "border-box" }}>
                   <ClientLogo c={c} />
                 </div>
                 <div style={{ padding: "20px 22px 22px", display: "flex", flexDirection: "column", gap: "6px", flexGrow: 1 }}>

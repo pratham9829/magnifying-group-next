@@ -64,7 +64,7 @@ function FooterAnchor({ link, className, style }: { link: FooterLink; className?
 function RegistrationList() {
   return (
     <dl className="mg-foot-reg">
-      <dt className="mg-foot-reg-title">Magnifying Solutions Pvt. Ltd.</dt>
+      <dt className="mg-foot-reg-title">Magnifying Solutions Private Limited</dt>
       {REGISTRATION.map(([label, value]) => (
         <div key={label} style={{ display: "contents" }}>
           <dt>{label}</dt>
@@ -94,7 +94,7 @@ export default function SiteFooter() {
           <div style={{ flex: "1 1 280px", display: "flex", flexDirection: "column", gap: "12px", maxWidth: "340px" }}>
             <span className="mg-foot-brand">Magnifying Group</span>
             <span>{TAGLINE}</span>
-            <span>{ADDRESS}</span>
+            <span><strong style={{ color: "#FFFFFF", fontWeight: 600 }}>Registered address:</strong> {ADDRESS}</span>
             <RegistrationList />
           </div>
           {LINK_GROUPS.map((group) => (
@@ -157,7 +157,7 @@ export default function SiteFooter() {
                 <path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
                 <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" strokeWidth="1.8" />
               </svg>
-              <span>{ADDRESS}</span>
+              <span><strong style={{ color: "#FFFFFF", fontWeight: 600 }}>Registered address:</strong> {ADDRESS}</span>
             </address>
           </div>
 

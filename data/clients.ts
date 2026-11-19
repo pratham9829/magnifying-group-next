@@ -17,6 +17,8 @@ export type Client = {
    * and set it here; until then a monogram badge is shown.
    */
   logo?: string;
+  /** Background behind the logo (default white). Use for logos with white text or their own solid background. */
+  plate?: string;
   /** Short initials for the monogram fallback (defaults to the first letters of the name). */
   initials?: string;
 };
@@ -33,18 +35,19 @@ export const sectorBlurb: Record<Sector, string> = {
 
 export const clients: Client[] = [
   { name: "DCM Shriram", detail: "Kota", sector: "Industry & manufacturing", initials: "DS" },
-  { name: "Sudarshan Industries", sector: "Industry & manufacturing", initials: "SI" },
-  { name: "Shiv Edibles", sector: "Food & beverages", initials: "SE" },
-  { name: "Kota Fresh", sector: "Food & beverages", initials: "KF" },
+  { name: "Sudarshan Industries", sector: "Industry & manufacturing", logo: "/images/clients/sudarshan.png" },
+  { name: "Shiv Edibles", detail: "Shiv Group Industries", sector: "Food & beverages", initials: "SE" },
+  { name: "Kota Fresh", detail: "Dairy", sector: "Food & beverages", initials: "KF" },
   { name: "Pingaksh Beverages Pvt. Ltd.", sector: "Food & beverages", initials: "PB" },
-  { name: "NPCL", sector: "Government & PSU", initials: "NP" },
+  { name: "NPCL", detail: "Noida Power Company Limited", sector: "Government & PSU", logo: "/images/clients/npcl.png" },
   { name: "DCF MNP Kota", sector: "Government & PSU", initials: "DM" },
-  { name: "Project Director, NFC", detail: "Kota, Rawatbhata", sector: "Government & PSU", initials: "NFC" },
-  { name: "Government College, Bundi", sector: "Education", initials: "GC" },
-  { name: "SBI Bank", detail: "The Krianas", sector: "Banking", logo: "/images/clients/sbi.svg" },
-  { name: "Radhika Vilas", detail: "Hotel", sector: "Hospitality", initials: "RV" },
-  { name: "Country Inn", detail: "Hotel", sector: "Hospitality", initials: "CI" },
-  { name: "VertexPI Technology Pvt. Ltd.", sector: "Technology", initials: "VP" },
+  { name: "Project Director, NFC", detail: "Kota, Rawatbhata", sector: "Government & PSU", logo: "/images/clients/nfc.png", plate: "#000000" },
+  { name: "Government Medical College, Bundi", sector: "Education", logo: "/images/clients/gmc-bundi.png", plate: "#000000" },
+  { name: "SBI Bank", sector: "Banking", logo: "/images/clients/sbi.svg" },
+  { name: "The Krianas", sector: "Hospitality", initials: "TK" },
+  { name: "Radhika Vilas", detail: "Hotel", sector: "Hospitality", logo: "/images/clients/radhika-vilas.jpg", plate: "#3C001A" },
+  { name: "Country Inn", detail: "Hotel", sector: "Hospitality", logo: "/images/clients/country-inn.jpg" },
+  { name: "VertexPI Technology Pvt. Ltd.", sector: "Technology", logo: "/images/clients/vertexpi.png", plate: "#0B192C" },
 ];
 
 export const sectors: Sector[] = Array.from(new Set(clients.map((c) => c.sector)));
