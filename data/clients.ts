@@ -34,20 +34,19 @@ export const sectorBlurb: Record<Sector, string> = {
 };
 
 export const clients: Client[] = [
-  { name: "DCM Shriram", detail: "Kota", sector: "Industry & manufacturing", initials: "DS" },
+  { name: "DCM Shriram", detail: "Kota", sector: "Industry & manufacturing", logo: "/images/clients/dcm-shriram.png", plate: "#0090C9" },
   { name: "Sudarshan Industries", sector: "Industry & manufacturing", logo: "/images/clients/sudarshan.png" },
-  { name: "Shiv Edibles", detail: "Shiv Group Industries", sector: "Food & beverages", initials: "SE" },
-  { name: "Kota Fresh", detail: "Dairy", sector: "Food & beverages", initials: "KF" },
-  { name: "Pingaksh Beverages Pvt. Ltd.", sector: "Food & beverages", initials: "PB" },
+  { name: "Shiv Edibles", detail: "Shiv Group Industries", sector: "Food & beverages", logo: "/images/clients/shiv-group.png" },
+  { name: "Kota Fresh", detail: "Dairy", sector: "Food & beverages", logo: "/images/clients/kota-fresh.webp" },
+  { name: "Pingaksh Beverages Pvt. Ltd.", sector: "Food & beverages", logo: "/images/clients/pingaksh.jpg" },
   { name: "NPCL", detail: "Noida Power Company Limited", sector: "Government & PSU", logo: "/images/clients/npcl.png" },
-  { name: "DCF MNP Kota", sector: "Government & PSU", initials: "DM" },
+  { name: "DCF MNP Kota", detail: "Forest Department, Govt. of Rajasthan", sector: "Government & PSU", logo: "/images/clients/rajasthan-forest-dept.jpg" },
   { name: "Project Director, NFC", detail: "Kota, Rawatbhata", sector: "Government & PSU", logo: "/images/clients/nfc.png", plate: "#000000" },
   { name: "Government Medical College, Bundi", sector: "Education", logo: "/images/clients/gmc-bundi.png", plate: "#000000" },
   { name: "SBI Bank", sector: "Banking", logo: "/images/clients/sbi.svg" },
-  { name: "The Krianas", sector: "Hospitality", initials: "TK" },
   { name: "Radhika Vilas", detail: "Hotel", sector: "Hospitality", logo: "/images/clients/radhika-vilas.jpg", plate: "#3C001A" },
   { name: "Country Inn", detail: "Hotel", sector: "Hospitality", logo: "/images/clients/country-inn.jpg" },
-  { name: "VertexPI Technology Pvt. Ltd.", sector: "Technology", logo: "/images/clients/vertexpi.png", plate: "#0B192C" },
+  { name: "VertexPI Technology Pvt. Ltd.", sector: "Technology", logo: "/images/clients/vertexpi.png" },
 ];
 
 export const sectors: Sector[] = Array.from(new Set(clients.map((c) => c.sector)));
