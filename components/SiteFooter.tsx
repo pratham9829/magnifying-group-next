@@ -43,7 +43,8 @@ const REGISTRATION: [string, string][] = [
 const CREDENTIALS = ["ISO 9001:2008 Certified", "250+ Channel Partners", "Serving clients since 2013"];
 
 const PHONE = { label: "+91 92522 52525", href: "tel:+919252252525" };
-const EMAIL = { label: "info@magnifyinggroup.com", href: "mailto:info@magnifyinggroup.com" };
+const EMAIL = { label: "enquiry@magnifyinggroup.com", href: "mailto:enquiry@magnifyinggroup.com" };
+const EMAIL_GENERAL = { label: "info@magnifyinggroup.com", href: "mailto:info@magnifyinggroup.com" };
 const ADDRESS = "349, Shopping Centre, Near Jain Mandir, Kota (Raj.) 324007";
 const TAGLINE = "Empowering hotels & enterprises with IT, security and digital solutions since 2013.";
 
@@ -107,6 +108,8 @@ export default function SiteFooter() {
             <span style={{ color: "#FFFFFF", fontWeight: 600 }}>Contact</span>
             <a href={PHONE.href} style={linkStyle}>{PHONE.label}</a>
             <a href={EMAIL.href} style={linkStyle}>{EMAIL.label}</a>
+            <a href={EMAIL_GENERAL.href} style={linkStyle}>{EMAIL_GENERAL.label}</a>
+            <Link href="/contact#email-directory" style={{ ...linkStyle, color: "#5CB0E9" }}>All department emails →</Link>
           </div>
         </div>
 
@@ -133,10 +136,21 @@ export default function SiteFooter() {
                 <path d="M3 7l9 6 9-6" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
               </svg>
               <span>
-                <small>Email us</small>
+                <small>Enquiries</small>
                 {EMAIL.label}
               </span>
             </a>
+            <a href={EMAIL_GENERAL.href} className="mg-foot-quick-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M3 7l9 6 9-6" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+              </svg>
+              <span>
+                <small>General</small>
+                {EMAIL_GENERAL.label}
+              </span>
+            </a>
+            <Link href="/contact#email-directory" className="mg-foot-more">All department emails →</Link>
             <address className="mg-foot-address">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
@@ -180,7 +194,7 @@ export default function SiteFooter() {
           ))}
         </div>
         <div className="mg-foot-bottom" style={{ borderTop: "1px solid #1C3046", paddingTop: "20px", display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "space-between", color: "#9FB0C2" }}>
-          <span>Â© 2026 Magnifying Group Private Limited. All rights reserved.</span>
+          <span>© 2026 Magnifying Group Private Limited. All rights reserved.</span>
           <span>Kota, Rajasthan</span>
         </div>
       </div>

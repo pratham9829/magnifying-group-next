@@ -8,12 +8,23 @@ export const metadata: Metadata = {
 };
 
 type DeptContact = { phone: string; role?: string };
-type Department = { title: string; blurb: string; contacts: DeptContact[] };
+type Department = { title: string; blurb: string; email?: string; contacts: DeptContact[] };
+
+const emailDirectory: { label: string; email: string }[] = [
+  { label: "General enquiries", email: "enquiry@magnifyinggroup.com" },
+  { label: "Sales", email: "sales@magnifyinggroup.com" },
+  { label: "Service & support", email: "service@magnifyinggroup.com" },
+  { label: "Accounts", email: "accounts@magnifyinggroup.com" },
+  { label: "Finance (CFO)", email: "cfo@magnifyinggroup.com" },
+  { label: "Store", email: "store@magnifyinggroup.com" },
+  { label: "Factory", email: "factory@magnifyinggroup.com" },
+];
 
 const departments: Department[] = [
   {
     title: "Accounts Department",
     blurb: "Invoices, billing and account queries",
+    email: "accounts@magnifyinggroup.com",
     contacts: [
       { phone: "7374006421" },
       { phone: "7374006440" },
@@ -34,6 +45,7 @@ const departments: Department[] = [
   {
     title: "Marketing/Sales",
     blurb: "New projects, quotes and sales",
+    email: "sales@magnifyinggroup.com",
     contacts: [
       { phone: "7374006427", role: "IT" },
       { phone: "7374006428", role: "IT" },
@@ -44,11 +56,13 @@ const departments: Department[] = [
   {
     title: "Hardware Service",
     blurb: "IT hardware repair and servicing",
+    email: "service@magnifyinggroup.com",
     contacts: [{ phone: "7374006422", role: "IT Hardware" }],
   },
   {
     title: "Service Call Registration",
     blurb: "Log a new service or support request",
+    email: "service@magnifyinggroup.com",
     contacts: [{ phone: "7374006434" }],
   },
   {
@@ -231,6 +245,11 @@ export default function Page() {
                   <span style={{"fontSize": "14px", "color": "#9FB0C2"}}>
                     {dept.blurb}
                   </span>
+                  {dept.email ? (
+                    <a href={`mailto:${dept.email}`} style={{"fontSize": "14px", "fontWeight": "600", "color": "#5CB0E9", "textDecoration": "none", "marginTop": "6px", "minHeight": "32px", "display": "inline-flex", "alignItems": "center"}}>
+                      {dept.email}
+                    </a>
+                  ) : null}
                 </header>
                 <ul style={{"listStyle": "none", "margin": "0", "padding": "0", "display": "flex", "flexDirection": "column", "gap": "12px"}}>
                   {dept.contacts.map((c) => (
@@ -248,6 +267,25 @@ export default function Page() {
                 </ul>
               </article>
             ))}
+          </div>
+          <div id="email-directory" style={{"display": "flex", "flexDirection": "column", "gap": "16px", "scrollMarginTop": "96px"}}>
+            <h3 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "21px", "letterSpacing": "-0.01em"}}>
+              Email directory
+            </h3>
+            <ul style={{"listStyle": "none", "margin": "0", "padding": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(min(100%, 280px), 1fr))", "gap": "12px"}}>
+              {emailDirectory.map((e) => (
+                <li key={e.email}>
+                  <a href={`mailto:${e.email}`} style={{"display": "flex", "flexDirection": "column", "gap": "2px", "padding": "14px 18px", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "textDecoration": "none", "overflowWrap": "normal"}}>
+                    <span style={{"fontSize": "12px", "fontWeight": "600", "letterSpacing": "0.04em", "color": "#9FB0C2"}}>
+                      {e.label}
+                    </span>
+                    <span style={{"fontWeight": "600", "fontSize": "15px", "color": "#FFFFFF"}}>
+                      {e.email}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

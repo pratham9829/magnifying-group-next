@@ -201,6 +201,7 @@ export default function SiteHeader() {
           <span className="mg-topbar-tagline">Kota, Rajasthan · Serving hotels &amp; enterprises across India</span>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 20px" }}>
             <a href="tel:+919252252525" style={{ color: "#E9EEF3", textDecoration: "none" }}>+91 92522 52525</a>
+            <a href="mailto:enquiry@magnifyinggroup.com" style={{ color: "#E9EEF3", textDecoration: "none" }}>enquiry@magnifyinggroup.com</a>
             <a href="mailto:info@magnifyinggroup.com" style={{ color: "#E9EEF3", textDecoration: "none" }}>info@magnifyinggroup.com</a>
           </div>
         </div>
@@ -303,6 +304,7 @@ export default function SiteHeader() {
             <Link href="/contact" className="mg-menu-cta">Get a free quote</Link>
             <div className="mg-menu-contact">
               <a href="tel:+919252252525">+91 92522 52525</a>
+              <a href="mailto:enquiry@magnifyinggroup.com">enquiry@magnifyinggroup.com</a>
               <a href="mailto:info@magnifyinggroup.com">info@magnifyinggroup.com</a>
             </div>
           </div>
