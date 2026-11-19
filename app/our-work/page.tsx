@@ -72,7 +72,7 @@ export default function Page() {
           </p>
           <dl style={{ margin: "8px 0 0", display: "flex", flexWrap: "wrap", gap: "16px 48px" }}>
             {[
-              { k: "5000+", v: "Happy clients" },
+              { k: "15,000+", v: "Happy clients" },
               { k: "20+", v: "Sectors served" },
               { k: "2013", v: "Delivering since" },
             ].map((s) => (
