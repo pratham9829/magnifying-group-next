@@ -111,7 +111,7 @@ export default function CareersDialogs() {
   return (
     <>
       {/* ---------------- application form ---------------- */}
-      <dialog ref={applyRef} aria-labelledby="apply-title" style={{ ...dialogStyle, width: "min(720px, calc(100vw - 32px))", maxHeight: "calc(100vh - 32px)" }}
+      <dialog ref={applyRef} className="mg-sheet" aria-labelledby="apply-title" style={{ ...dialogStyle, width: "min(720px, calc(100vw - 32px))", maxHeight: "calc(100vh - 32px)" }}
         onClick={(e) => e.target === applyRef.current && applyRef.current?.close()}>
         <form ref={formRef} noValidate onSubmit={submit} style={{ display: "flex", flexDirection: "column", margin: 0 }}>
           <div style={headBar}>
@@ -157,13 +157,13 @@ export default function CareersDialogs() {
 
           <div style={{ padding: "18px 26px 24px", display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "flex-end", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
             <button type="button" onClick={() => applyRef.current?.close()} style={{ background: "transparent", border: "1.5px solid rgba(255,255,255,0.3)", color: "#FFFFFF", font: "inherit", fontWeight: 600, padding: "12px 22px", borderRadius: "12px", minHeight: "44px", cursor: "pointer" }}>Cancel</button>
-            <button type="submit" style={{ background: GRAD_PRIMARY, border: 0, color: "#FFFFFF", font: "inherit", fontWeight: 600, padding: "12px 24px", borderRadius: "12px", minHeight: "44px", cursor: "pointer" }}>Submit application</button>
+            <button type="submit" className="mg-px" style={{ background: GRAD_PRIMARY, border: 0, color: "#FFFFFF", font: "inherit", fontWeight: 600, padding: "12px 24px", borderRadius: "12px", minHeight: "44px", cursor: "pointer" }}>Submit application</button>
           </div>
         </form>
       </dialog>
 
       {/* ---------------- "how would you like to send it?" ---------------- */}
-      <dialog ref={chooserRef} aria-labelledby="mail-chooser-title" style={{ ...dialogStyle, width: "min(460px, calc(100vw - 32px))" }}
+      <dialog ref={chooserRef} className="mg-sheet" aria-labelledby="mail-chooser-title" style={{ ...dialogStyle, width: "min(460px, calc(100vw - 32px))" }}
         onClick={(e) => e.target === chooserRef.current && chooserRef.current?.close()}>
         <div style={headBar}>
           <div style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
@@ -172,7 +172,7 @@ export default function CareersDialogs() {
           </div>
           <button type="button" aria-label="Close" style={closeBtn} onClick={() => chooserRef.current?.close()}>×</button>
         </div>
-        <div style={{ padding: "20px 24px 24px", display: "flex", flexDirection: "column", gap: "10px" }}>
+        <div className="mg-px" style={{ padding: "20px 24px 24px", display: "flex", flexDirection: "column", gap: "10px" }}>
           {mail?.note && <p style={{ margin: "0 0 4px", color: "#C5C8CD", fontSize: "14px" }}>{mail.note}</p>}
           <a href={gmail} target="_blank" rel="noopener noreferrer" onClick={closeChooserSoon} style={option}>
             <span style={icon("#FCE8E6", "#C5221F")}>G</span>Gmail<span style={{ marginLeft: "auto", color: "#9AA3AE", fontWeight: 500, fontSize: "13px" }}>opens in browser</span>

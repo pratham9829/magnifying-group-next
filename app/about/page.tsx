@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Top_Workspace_Office.jpg/960px-Top_Workspace_Office.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div className="mg-px mg-pt mg-pb" style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -25,16 +25,16 @@ export default function Page() {
               About us
             </span>
           </nav>
-          <h1 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5vw, 68px)", "lineHeight": "1.02", "letterSpacing": "-0.03em", "maxWidth": "900px"}}>
+          <h1 className="mg-h1" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5vw, 68px)", "lineHeight": "1.02", "letterSpacing": "-0.03em", "maxWidth": "900px"}}>
             A Kota-built technology partner for India’s hotels and businesses.
           </h1>
-          <p style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "680px"}}>
+          <p className="mg-lead" style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "680px"}}>
             Since 2013, Magnifying Group has designed, installed and supported IT, security and cloud systems — one accountable team from first survey to everyday support.
           </p>
         </div>
       </section>
-      <section style={{"padding": "0 24px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "-44px auto 0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 200px), 1fr))"}}>
+      <section className="mg-px" style={{"padding": "0 24px"}}>
+        <div className="mg-grid-2" style={{"maxWidth": "1240px", "margin": "-44px auto 0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "16px", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 200px), 1fr))"}}>
           <div style={{"padding": "28px", "borderRight": "1px solid rgba(255,255,255,0.1)", "display": "flex", "flexDirection": "column", "gap": "4px"}}>
             <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "40px", "letterSpacing": "-0.02em"}}>
               2013
@@ -69,13 +69,13 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "56px"}}>
+      <section className="mg-px mg-pt mg-pb" style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
+        <div className="mg-split" style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "56px"}}>
           <div style={{"flex": "1 1 420px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Our story
             </span>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em"}}>
               From a single shop in Kota to a pan-India partner network.
             </h2>
             <p style={{"margin": "0", "color": "#C5C8CD", "fontSize": "17px"}}>
@@ -85,13 +85,13 @@ export default function Page() {
               Today we work with 250+ channel partners and 25+ service providers to deliver complete technology setups for hotels, resorts and enterprises.
             </p>
           </div>
-          <div role="img" aria-label="Magnifying Group team with hotel technology" style={{"flex": "1 1 420px", "minWidth": "0", "minHeight": "380px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/site/about-two-img-1.jpg') center / cover no-repeat"}}>
+          <div role="img" aria-label="Magnifying Group team with hotel technology" className="mg-media" style={{"flex": "1 1 420px", "minWidth": "0", "minHeight": "380px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/site/about-two-img-1.jpg') center / cover no-repeat"}}>
           </div>
         </div>
       </section>
-      <section style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+      <section className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", "gap": "20px"}}>
-          <div style={{"background": "#08111F", "color": "#FFFFFF", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
+          <div className="mg-card" style={{"background": "#08111F", "color": "#FFFFFF", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Vision
             </span>
@@ -99,7 +99,7 @@ export default function Page() {
               To be the most trusted technology partner for hospitality in India — where every guest stay runs on infrastructure that simply works.
             </p>
           </div>
-          <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
+          <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Mission
             </span>
@@ -109,13 +109,13 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"background": "#102238", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
+      <section className="mg-px mg-pt mg-pb" style={{"background": "#102238", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "44px"}}>
           <div style={{"display": "flex", "flexDirection": "column", "gap": "14px", "maxWidth": "720px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Core values
             </span>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em"}}>
               What we hold ourselves to.
             </h2>
           </div>
@@ -201,15 +201,15 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "center"}}>
-          <div role="img" aria-label="Gaurav Jain, Founder & Director" style={{"flex": "0 0 auto", "width": "260px", "height": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/site/founder.png') center / contain no-repeat"}}>
+      <section className="mg-px mg-pt mg-pb" style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
+        <div className="mg-split" style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "center"}}>
+          <div role="img" aria-label="Gaurav Jain, Founder & Director" className="mg-portrait" style={{"flex": "0 0 auto", "width": "260px", "height": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/site/founder.png') center / contain no-repeat"}}>
           </div>
           <div style={{"flex": "1 1 480px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Leadership
             </span>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "40px", "letterSpacing": "-0.02em"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "40px", "letterSpacing": "-0.02em"}}>
               Gaurav Jain
             </h2>
             <span style={{"color": "#C5C8CD"}}>

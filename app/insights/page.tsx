@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wikimedia_Servers-0001_42.jpg/960px-Wikimedia_Servers-0001_42.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div className="mg-px mg-pt mg-pb" style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -24,13 +24,13 @@ export default function Page() {
               Insights
             </span>
           </nav>
-          <h1 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5vw, 68px)", "lineHeight": "1.02", "letterSpacing": "-0.03em"}}>
+          <h1 className="mg-h1" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5vw, 68px)", "lineHeight": "1.02", "letterSpacing": "-0.03em"}}>
             News &amp; insights
           </h1>
-          <p style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "640px"}}>
+          <p className="mg-lead" style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "640px"}}>
             Project updates, practical guides and technology tips for hotels and businesses.
           </p>
-          <div role="group" aria-label="Filter posts" style={{"display": "flex", "flexWrap": "wrap", "gap": "10px", "marginTop": "8px"}}>
+          <div role="group" aria-label="Filter posts" className="mg-chips" style={{"display": "flex", "flexWrap": "wrap", "gap": "10px", "marginTop": "8px"}}>
             <button type="button" data-filter="all" style={{"background": "linear-gradient(270deg, #FA5674 0%, #6065D4 100%)", "color": "#FFFFFF", "border": "0", "borderRadius": "999px", "padding": "10px 18px", "minHeight": "44px", "fontWeight": "600", "cursor": "pointer"}}>
               All
             </button>
@@ -46,10 +46,10 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "clamp(58px, 7.74vw, 96px) 24px"}}>
+      <section className="mg-px mg-pt mg-pb" style={{"padding": "clamp(58px, 7.74vw, 96px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "48px"}}>
           <Link href="/insights/hotel-wifi-planning" data-cat="guide" style={{"display": "flex", "flexWrap": "wrap", "textDecoration": "none", "color": "#FFFFFF", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "overflow": "hidden"}}>
-            <div role="img" aria-label="Network technician at a server rack" style={{"flex": "1 1 460px", "minHeight": "320px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Network_server_and_technician.jpg/960px-Network_server_and_technician.jpg') center / cover no-repeat"}}>
+            <div role="img" aria-label="Network technician at a server rack" className="mg-media" style={{"flex": "1 1 460px", "minHeight": "320px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Network_server_and_technician.jpg/960px-Network_server_and_technician.jpg') center / cover no-repeat"}}>
             </div>
             <div style={{"flex": "1 1 420px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "14px", "justifyContent": "center"}}>
               <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>

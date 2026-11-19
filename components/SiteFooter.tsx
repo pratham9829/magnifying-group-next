@@ -3,9 +3,9 @@ import Link from "next/link";
 export default function SiteFooter() {
   return (
     <>
-      <footer style={{"background": "#08111F", "color": "#C5C8CD", "padding": "clamp(31px, 4.52vw, 56px) 24px 32px", "fontSize": "14px"}}>
+      <footer className="mg-px mg-pt" style={{"background": "#08111F", "color": "#C5C8CD", "padding": "clamp(31px, 4.52vw, 56px) 24px 32px", "fontSize": "14px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "40px"}}>
-          <div style={{"display": "flex", "flexWrap": "wrap", "gap": "40px", "justifyContent": "space-between"}}>
+          <div className="mg-split mg-footer-cols" style={{"display": "flex", "flexWrap": "wrap", "gap": "40px", "justifyContent": "space-between"}}>
             <div style={{"flex": "1 1 280px", "display": "flex", "flexDirection": "column", "gap": "12px", "maxWidth": "340px"}}>
               <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "20px", "color": "#FFFFFF"}}>
                 Magnifying Group

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState, type CSSProperties, type MouseEvent } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
 import { companyLinks, insightsLinks, services } from "@/data/navigation";
 
 type Menu = "company" | "services" | "insights" | null;
@@ -75,37 +75,6 @@ const solutionLink: CSSProperties = {
   gap: "10px",
 };
 
-// mobile menu styles
-const mRow: CSSProperties = {
-  display: "flex",
-  alignItems: "center",
-  justifyContent: "space-between",
-  width: "100%",
-  minHeight: "52px",
-  padding: "12px 4px",
-  boxSizing: "border-box",
-  background: "transparent",
-  border: 0,
-  borderBottom: "1px solid #1C3046",
-  color: "#FFFFFF",
-  font: "inherit",
-  fontSize: "17px",
-  fontWeight: 600,
-  textDecoration: "none",
-  cursor: "pointer",
-  textAlign: "left",
-};
-const mSubLink: CSSProperties = {
-  display: "flex",
-  alignItems: "center",
-  minHeight: "44px",
-  padding: "8px 16px",
-  boxSizing: "border-box",
-  color: "#C5C8CD",
-  fontSize: "15px",
-  textDecoration: "none",
-};
-
 function sectionFor(path: string): Section {
   if (/^\/(about|team|careers|branches)/.test(path)) return "company";
   if (/^\/(services|solutions)/.test(path)) return "services";
@@ -141,7 +110,46 @@ export default function SiteHeader() {
   const [svc, setSvc] = useState(0);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSection, setMobileSection] = useState<Menu>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const wasOpen = useRef(false);
   const active = sectionFor(pathname);
+
+  // compact header once the page scrolls
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // full-screen menu: lock page scroll, move focus in, restore focus on close
+  useEffect(() => {
+    const root = document.documentElement;
+    if (mobileOpen) {
+      root.classList.add("mg-menu-open");
+      document.body.style.overflow = "hidden";
+      closeRef.current?.focus();
+    } else {
+      root.classList.remove("mg-menu-open");
+      document.body.style.overflow = "";
+      if (wasOpen.current) toggleRef.current?.focus();
+    }
+    wasOpen.current = mobileOpen;
+    return () => {
+      root.classList.remove("mg-menu-open");
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  // menu is mobile-only: close it if the viewport grows to desktop
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const onChange = () => mq.matches && setMobileOpen(false);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
 
   // close menus when navigating
   useEffect(() => {
@@ -187,8 +195,8 @@ export default function SiteHeader() {
   const current = services[svc];
 
   return (
-    <div style={{ width: "100%", color: "#FFFFFF", position: "relative", zIndex: 50 }}>
-      <div style={{ background: "#08111F", color: "#C5C8CD", fontSize: "13px" }}>
+    <div className="mg-header" data-scrolled={scrolled ? "true" : undefined} style={{ width: "100%", color: "#FFFFFF", position: "relative", zIndex: 50 }}>
+      <div className="mg-topbar" style={{ background: "#08111F", color: "#C5C8CD", fontSize: "13px" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "10px 24px", display: "flex", flexWrap: "wrap", gap: "8px 24px", justifyContent: "space-between", alignItems: "center" }}>
           <span className="mg-topbar-tagline">Kota, Rajasthan · Serving hotels &amp; enterprises across India</span>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 20px" }}>
@@ -198,7 +206,7 @@ export default function SiteHeader() {
         </div>
       </div>
 
-      <header style={{ background: "#08111F", borderBottom: "1px solid #1C3046" }}>
+      <header className="mg-header-bar" style={{ background: "#08111F", borderBottom: "1px solid #1C3046" }}>
         <div className="mg-header-row" style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", gap: "16px 32px", alignItems: "center", justifyContent: "space-between" }}>
           <Link href="/" style={{ display: "flex", alignItems: "center", gap: "12px", textDecoration: "none", color: "#FFFFFF", flexShrink: 0 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -225,8 +233,9 @@ export default function SiteHeader() {
           </Link>
 
           <button
+            ref={toggleRef}
             type="button"
-            className="mg-mobile-only"
+            className="mg-mobile-only mg-menu-toggle"
             aria-expanded={mobileOpen}
             aria-controls="mg-mobile-menu"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
@@ -237,53 +246,68 @@ export default function SiteHeader() {
           </button>
         </div>
 
-        {mobileOpen && (
-          <nav id="mg-mobile-menu" aria-label="Mobile" className="mg-mobile-only" style={{ flexDirection: "column", padding: "4px 20px 24px", borderTop: "1px solid #1C3046", background: "#08111F", maxHeight: "calc(100vh - 140px)", overflowY: "auto" }}>
-            <button type="button" aria-expanded={mobileSection === "company"} onClick={() => toggleMobileSection("company")} style={{ ...mRow, color: active === "company" ? BLUE : "#FFFFFF" }}>
-              Company<Chevron open={mobileSection === "company"} />
-            </button>
-            {mobileSection === "company" && (
-              <div style={{ display: "flex", flexDirection: "column", padding: "6px 0", borderBottom: "1px solid #1C3046" }}>
-                {companyLinks.map((l) => (
-                  <Link key={l.name} href={l.href} style={mSubLink}>{l.name}</Link>
-                ))}
-              </div>
-            )}
-
-            <button type="button" aria-expanded={mobileSection === "services"} onClick={() => toggleMobileSection("services")} style={{ ...mRow, color: active === "services" ? BLUE : "#FFFFFF" }}>
-              Services<Chevron open={mobileSection === "services"} />
-            </button>
-            {mobileSection === "services" && (
-              <div style={{ display: "flex", flexDirection: "column", padding: "6px 0", borderBottom: "1px solid #1C3046" }}>
-                <Link href="/services" style={{ ...mSubLink, color: "#FFFFFF", fontWeight: 600 }}>All services</Link>
-                {services.map((s) => (
-                  <Link key={s.href} href={s.href} style={mSubLink}>{s.name}</Link>
-                ))}
-              </div>
-            )}
-
-            <Link href="/hospitality" style={{ ...mRow, color: active === "hospitality" ? BLUE : "#FFFFFF" }}>Hospitality</Link>
-
-            <button type="button" aria-expanded={mobileSection === "insights"} onClick={() => toggleMobileSection("insights")} style={{ ...mRow, color: active === "insights" ? BLUE : "#FFFFFF" }}>
-              Insights<Chevron open={mobileSection === "insights"} />
-            </button>
-            {mobileSection === "insights" && (
-              <div style={{ display: "flex", flexDirection: "column", padding: "6px 0", borderBottom: "1px solid #1C3046" }}>
-                {insightsLinks.map((l) => (
-                  <Link key={l.name} href={l.href} style={mSubLink}>{l.name}</Link>
-                ))}
-              </div>
-            )}
-
-            <Link href="/faqs" style={{ ...mRow, color: active === "faqs" ? BLUE : "#FFFFFF" }}>FAQs</Link>
-            <Link href="/contact" style={{ ...mRow, color: active === "contact" ? BLUE : "#FFFFFF" }}>Contact</Link>
-
-            <Link href="/contact" style={{ marginTop: "20px", background: GRAD_PRIMARY, color: "#FFFFFF", textDecoration: "none", fontWeight: 600, fontSize: "16px", padding: "14px 20px", borderRadius: "12px", minHeight: "48px", boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              Get a free quote
-            </Link>
-          </nav>
-        )}
       </header>
+
+      {mobileOpen && (
+        <div id="mg-mobile-menu" className="mg-menu" role="dialog" aria-modal="true" aria-label="Menu">
+          <div className="mg-menu-top">
+            <Link href="/" onClick={() => setMobileOpen(false)} style={{ display: "flex" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/site/logo.png" alt="Magnifying Group" width={188} height={44} style={{ display: "block", height: "34px", width: "auto" }} />
+            </Link>
+            <button ref={closeRef} type="button" aria-label="Close menu" onClick={() => setMobileOpen(false)} className="mg-menu-close">
+              <MenuIcon open />
+            </button>
+          </div>
+
+          <nav aria-label="Mobile" className="mg-menu-list">
+            {([
+              { kind: "group", key: "company", label: "Company", links: companyLinks },
+              { kind: "group", key: "services", label: "Services", links: [{ name: "All services", href: "/services" }, ...services] },
+              { kind: "link", key: "hospitality", label: "Hospitality", href: "/hospitality" },
+              { kind: "group", key: "insights", label: "Insights", links: insightsLinks },
+              { kind: "link", key: "faqs", label: "FAQs", href: "/faqs" },
+              { kind: "link", key: "contact", label: "Contact", href: "/contact" },
+            ] as const).map((item, i) => {
+              const isActive = active === item.key;
+              if (item.kind === "link") {
+                return (
+                  <Link key={item.key} href={item.href} className="mg-menu-row" data-active={isActive || undefined}
+                    aria-current={isActive ? "page" : undefined} style={{ ["--i" as string]: i }}>
+                    {item.label}
+                  </Link>
+                );
+              }
+              const expanded = mobileSection === item.key;
+              return (
+                <div key={item.key} className="mg-menu-group" style={{ ["--i" as string]: i }}>
+                  <button type="button" className="mg-menu-row" data-active={isActive || undefined}
+                    aria-expanded={expanded} aria-controls={`mg-sub-${item.key}`}
+                    onClick={() => toggleMobileSection(item.key)}>
+                    {item.label}
+                    <span className="mg-menu-plus" aria-hidden="true" data-open={expanded || undefined} />
+                  </button>
+                  {expanded && (
+                    <div id={`mg-sub-${item.key}`} className="mg-menu-sub">
+                      {item.links.map((l) => (
+                        <Link key={l.name + l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined}>{l.name}</Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </nav>
+
+          <div className="mg-menu-foot">
+            <Link href="/contact" className="mg-menu-cta">Get a free quote</Link>
+            <div className="mg-menu-contact">
+              <a href="tel:+919252252525">+91 92522 52525</a>
+              <a href="mailto:info@magnifyinggroup.com">info@magnifyinggroup.com</a>
+            </div>
+          </div>
+        </div>
+      )}
 
       <div className="mg-desktop-only" style={{ position: "relative", maxWidth: "1240px", margin: "0 auto" }}>
         {open === "company" && (

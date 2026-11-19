@@ -9,18 +9,18 @@ export default function Page() {
   return (
     <>
       <section id="top" style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lobby_of_The_Oberoi%2C_Bangalore.jpg/960px-Lobby_of_The_Oberoi%2C_Bangalore.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(53px, 7.1vw, 88px) 24px clamp(40px, 5.81vw, 72px)", "display": "flex", "flexWrap": "wrap", "gap": "56px", "alignItems": "flex-start"}}>
+        <div className="mg-px mg-pt mg-pb mg-split" style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(53px, 7.1vw, 88px) 24px clamp(40px, 5.81vw, 72px)", "display": "flex", "flexWrap": "wrap", "gap": "56px", "alignItems": "flex-start"}}>
           <div style={{"flex": "999 1 520px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "28px"}}>
-            <span style={{"alignSelf": "flex-start", "border": "1px solid #2D4A66", "color": "#5CB0E9", "fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.1em", "textTransform": "uppercase", "padding": "8px 14px", "borderRadius": "999px"}}>
+            <span className="mg-pill" style={{"alignSelf": "flex-start", "border": "1px solid #2D4A66", "color": "#5CB0E9", "fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.1em", "textTransform": "uppercase", "padding": "8px 14px", "borderRadius": "999px"}}>
               Complete technology solutions · Since 2013
             </span>
-            <h1 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5.2vw, 72px)", "lineHeight": "1.02", "letterSpacing": "-0.03em"}}>
+            <h1 className="mg-h1" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5.2vw, 72px)", "lineHeight": "1.02", "letterSpacing": "-0.03em"}}>
               IT, security &amp; cloud that keeps your hotel running.
             </h1>
-            <p style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "600px"}}>
+            <p className="mg-lead" style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "600px"}}>
               Network, servers, AV, CCTV and cloud — designed, installed and supported by one team. Built for hotels and resorts, trusted by enterprises.
             </p>
-            <div style={{"display": "flex", "flexWrap": "wrap", "gap": "14px"}}>
+            <div className="mg-btn-row" style={{"display": "flex", "flexWrap": "wrap", "gap": "14px"}}>
               <a href="#quote" style={{"background": "linear-gradient(270deg, #FA5674 0%, #6065D4 100%)", "color": "#FFFFFF", "textDecoration": "none", "fontWeight": "600", "padding": "15px 26px", "borderRadius": "12px", "minHeight": "44px", "boxSizing": "border-box", "display": "inline-flex", "alignItems": "center"}}>
                 Get a free site assessment
               </a>
@@ -28,7 +28,7 @@ export default function Page() {
                 Explore services
               </a>
             </div>
-            <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 150px), 1fr))", "gap": "0", "marginTop": "24px", "borderTop": "1px solid #1F3650"}}>
+            <div className="mg-stats" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 150px), 1fr))", "gap": "0", "marginTop": "24px", "borderTop": "1px solid #1F3650"}}>
               <div style={{"padding": "22px 16px 0 0", "display": "flex", "flexDirection": "column", "gap": "4px"}}>
                 <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "36px", "letterSpacing": "-0.02em"}}>
                   15,000+
@@ -63,7 +63,7 @@ export default function Page() {
               </div>
             </div>
           </div>
-          <form id="quote" style={{"flex": "1 1 360px", "background": "#102238", "color": "#FFFFFF", "borderRadius": "16px", "padding": "32px", "display": "flex", "flexDirection": "column", "gap": "16px", "boxShadow": "0 24px 60px rgba(0,0,0,0.35)"}}>
+          <form id="quote" className="mg-card" style={{"flex": "1 1 360px", "background": "#102238", "color": "#FFFFFF", "borderRadius": "16px", "padding": "32px", "display": "flex", "flexDirection": "column", "gap": "16px", "boxShadow": "0 24px 60px rgba(0,0,0,0.35)"}}>
             <div style={{"display": "flex", "flexDirection": "column", "gap": "4px"}}>
               <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "24px", "letterSpacing": "-0.01em"}}>
                 Get a free quote
@@ -141,24 +141,24 @@ export default function Page() {
           </form>
         </div>
       </section>
-      <section id="hospitality" style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "56px", "alignItems": "center"}}>
+      <section id="hospitality" className="mg-px mg-pt mg-pb" style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
+        <div className="mg-split" style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "56px", "alignItems": "center"}}>
           <div style={{"flex": "1 1 440px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "20px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Smart infrastructure for hospitality
             </span>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(32px, 3.6vw, 48px)", "lineHeight": "1.08", "letterSpacing": "-0.02em"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(32px, 3.6vw, 48px)", "lineHeight": "1.08", "letterSpacing": "-0.02em"}}>
               Your complete technology partner — from lobby Wi-Fi to the server room.
             </h2>
-            <p style={{"margin": "0", "fontSize": "18px", "color": "#C5C8CD"}}>
+            <p className="mg-lead" style={{"margin": "0", "fontSize": "18px", "color": "#C5C8CD"}}>
               Guests notice when the Wi-Fi drops, the TV won't cast or the door camera is dark. We set up and look after the whole stack so your team can focus on hospitality, not hardware.
             </p>
             <a href="#contact" style={{"alignSelf": "flex-start", "fontWeight": "600", "color": "#FFFFFF", "minHeight": "44px", "display": "inline-flex", "alignItems": "center"}}>
               Talk to a hospitality specialist →
             </a>
           </div>
-          <div style={{"flex": "1 1 520px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", "gap": "16px"}}>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
+          <div className="mg-grid-2" style={{"flex": "1 1 520px", "minWidth": "0", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", "gap": "16px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"width": "40px", "height": "40px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 19.5h.01">
@@ -172,7 +172,7 @@ export default function Page() {
                 Reliable guest and staff networks across rooms, lobby and lawns.
               </span>
             </div>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"width": "40px", "height": "40px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01">
@@ -186,7 +186,7 @@ export default function Page() {
                 On-site servers set up, secured and monitored.
               </span>
             </div>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"width": "40px", "height": "40px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M3 5h18v12H3zM8 21h8M12 17v4">
@@ -200,7 +200,7 @@ export default function Page() {
                 Rooms, banquets and conference halls that just work.
               </span>
             </div>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"width": "40px", "height": "40px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M3 7h11v10H3zM14 10l7-3v10l-7-3">
@@ -214,7 +214,7 @@ export default function Page() {
                 Coverage you can check from your phone.
               </span>
             </div>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"width": "40px", "height": "40px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M7 18a5 5 0 01-.5-10A6 6 0 0118 9a4.5 4.5 0 01-1 9z">
@@ -228,7 +228,7 @@ export default function Page() {
                 Backups and apps that stay up when hardware doesn’t.
               </span>
             </div>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "14px", "padding": "22px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
               <span style={{"width": "40px", "height": "40px", "borderRadius": "10px", "background": "#08111F", "display": "inline-flex", "alignItems": "center", "justifyContent": "center"}}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M9 3h6v4H9zM5 5h4M15 5h4v16H5V5M9 13l2 2 4-4">
@@ -245,14 +245,14 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="services" style={{"background": "#102238", "padding": "clamp(62px, 8.39vw, 104px) 24px", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)"}}>
+      <section id="services" className="mg-px mg-pt mg-pb" style={{"background": "#102238", "padding": "clamp(62px, 8.39vw, 104px) 24px", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "48px"}}>
           <div style={{"display": "flex", "flexWrap": "wrap", "gap": "24px", "justifyContent": "space-between", "alignItems": "flex-end"}}>
             <div style={{"flex": "1 1 520px", "display": "flex", "flexDirection": "column", "gap": "14px"}}>
               <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
                 Our services
               </span>
-              <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(32px, 3.6vw, 48px)", "lineHeight": "1.08", "letterSpacing": "-0.02em"}}>
+              <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(32px, 3.6vw, 48px)", "lineHeight": "1.08", "letterSpacing": "-0.02em"}}>
                 Ten disciplines. One accountable team.
               </h2>
             </div>
@@ -260,7 +260,7 @@ export default function Page() {
               Comprehensive IT, security and cloud solutions for hospitality and enterprises — so you never juggle five vendors again.
             </p>
           </div>
-          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(min(100%, 270px), 1fr))", "gap": "0", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderLeft": "1px solid rgba(255,255,255,0.1)"}}>
+          <div className="mg-snap mg-snap-cells" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(min(100%, 270px), 1fr))", "gap": "0", "borderTop": "1px solid rgba(255,255,255,0.1)", "borderLeft": "1px solid rgba(255,255,255,0.1)"}}>
             <a href="#quote" style={{"textDecoration": "none", "color": "#FFFFFF", "padding": "28px", "borderRight": "1px solid rgba(255,255,255,0.1)", "borderBottom": "1px solid rgba(255,255,255,0.1)", "display": "flex", "flexDirection": "column", "gap": "14px", "minHeight": "200px", "boxSizing": "border-box"}}>
               <span style={{"display": "flex", "justifyContent": "space-between", "alignItems": "center"}}>
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5CB0E9" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -434,19 +434,19 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="process" style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
+      <section id="process" className="mg-px mg-pt mg-pb" style={{"padding": "clamp(62px, 8.39vw, 104px) 24px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "48px"}}>
           <div style={{"display": "flex", "flexDirection": "column", "gap": "14px", "maxWidth": "720px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               How we work
             </span>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(32px, 3.6vw, 48px)", "lineHeight": "1.08", "letterSpacing": "-0.02em"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(32px, 3.6vw, 48px)", "lineHeight": "1.08", "letterSpacing": "-0.02em"}}>
               Seamless delivery, start to support.
             </h2>
           </div>
-          <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", "gap": "24px"}}>
+          <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", "gap": "24px"}}>
             <div style={{"borderTop": "3px solid rgba(255,255,255,0.3)", "paddingTop": "24px", "display": "flex", "flexDirection": "column", "gap": "12px"}}>
-              <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "56px", "lineHeight": "1", "color": "#5CB0E9"}}>
+              <span className="mg-num" style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "56px", "lineHeight": "1", "color": "#5CB0E9"}}>
                 01
               </span>
               <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "24px"}}>
@@ -457,7 +457,7 @@ export default function Page() {
               </span>
             </div>
             <div style={{"borderTop": "3px solid rgba(255,255,255,0.3)", "paddingTop": "24px", "display": "flex", "flexDirection": "column", "gap": "12px"}}>
-              <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "56px", "lineHeight": "1", "color": "#5CB0E9"}}>
+              <span className="mg-num" style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "56px", "lineHeight": "1", "color": "#5CB0E9"}}>
                 02
               </span>
               <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "24px"}}>
@@ -468,7 +468,7 @@ export default function Page() {
               </span>
             </div>
             <div style={{"borderTop": "3px solid rgba(255,255,255,0.3)", "paddingTop": "24px", "display": "flex", "flexDirection": "column", "gap": "12px"}}>
-              <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "56px", "lineHeight": "1", "color": "#5CB0E9"}}>
+              <span className="mg-num" style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "56px", "lineHeight": "1", "color": "#5CB0E9"}}>
                 03
               </span>
               <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "24px"}}>
@@ -481,16 +481,16 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="about" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "background": "#08111F", "color": "#FFFFFF", "borderRadius": "24px", "padding": "clamp(35px, 5.16vw, 64px) clamp(31px, 4.52vw, 56px)", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "center"}}>
-          <div role="img" aria-label="Gaurav Jain, Founder & Director" style={{"flex": "0 0 auto", "width": "220px", "height": "260px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "textAlign": "center", "fontSize": "13px", "padding": "16px", "boxSizing": "border-box", "background": "#13243B url('/images/site/founder.png') center / contain no-repeat"}}>
+      <section id="about" className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+        <div className="mg-card mg-split" style={{"maxWidth": "1240px", "margin": "0 auto", "background": "#08111F", "color": "#FFFFFF", "borderRadius": "24px", "padding": "clamp(35px, 5.16vw, 64px) clamp(31px, 4.52vw, 56px)", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "center"}}>
+          <div role="img" aria-label="Gaurav Jain, Founder & Director" className="mg-portrait" style={{"flex": "0 0 auto", "width": "220px", "height": "260px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "textAlign": "center", "fontSize": "13px", "padding": "16px", "boxSizing": "border-box", "background": "#13243B url('/images/site/founder.png') center / contain no-repeat"}}>
           </div>
           <div style={{"flex": "1 1 480px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "20px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Why Magnifying Group
             </span>
-            <p style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(24px, 2.6vw, 34px)", "lineHeight": "1.25", "letterSpacing": "-0.01em"}}>
-              ““Technology should never be the reason a guest has a bad stay or a business loses a day. We design it properly, install it cleanly and stay on call long after go-live.””
+            <p className="mg-quote" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(24px, 2.6vw, 34px)", "lineHeight": "1.25", "letterSpacing": "-0.01em"}}>
+              “Technology should never be the reason a guest has a bad stay or a business loses a day. We design it properly, install it cleanly and stay on call long after go-live.”
             </p>
             <div style={{"display": "flex", "flexDirection": "column"}}>
               <span style={{"fontWeight": "600"}}>
@@ -517,13 +517,13 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="contact" style={{"background": "linear-gradient(270deg, #FA5674 0%, #6065D4 100%)", "padding": "clamp(53px, 7.1vw, 88px) 24px"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "flex-start", "justifyContent": "space-between"}}>
+      <section id="contact" className="mg-px mg-pt mg-pb" style={{"background": "linear-gradient(270deg, #FA5674 0%, #6065D4 100%)", "padding": "clamp(53px, 7.1vw, 88px) 24px"}}>
+        <div className="mg-split" style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexWrap": "wrap", "gap": "48px", "alignItems": "flex-start", "justifyContent": "space-between"}}>
           <div style={{"flex": "1 1 480px", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(34px, 4vw, 56px)", "lineHeight": "1.04", "letterSpacing": "-0.02em", "color": "#FFFFFF"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(34px, 4vw, 56px)", "lineHeight": "1.04", "letterSpacing": "-0.02em", "color": "#FFFFFF"}}>
               Ready to upgrade your IT, security or hospitality tech?
             </h2>
-            <div style={{"display": "flex", "flexWrap": "wrap", "gap": "14px"}}>
+            <div className="mg-btn-row" style={{"display": "flex", "flexWrap": "wrap", "gap": "14px"}}>
               <a href="#quote" style={{"background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "color": "#FFFFFF", "textDecoration": "none", "fontWeight": "600", "padding": "15px 26px", "borderRadius": "12px", "minHeight": "44px", "boxSizing": "border-box", "display": "inline-flex", "alignItems": "center"}}>
                 Get a free quote
               </a>

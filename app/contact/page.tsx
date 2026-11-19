@@ -73,7 +73,7 @@ export default function Page() {
   return (
     <>
       <section style={{"background": "linear-gradient(100deg, rgba(11,25,44,0.95) 0%, rgba(11,25,44,0.85) 50%, rgba(11,25,44,0.55) 100%), url('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lone_office_worker_%28Unsplash%29.jpg/960px-Lone_office_worker_%28Unsplash%29.jpg') center / cover no-repeat, #08111F", "color": "#FFFFFF"}}>
-        <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(84px, 11.29vw, 140px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
+        <div className="mg-px mg-pt mg-pb" style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "clamp(40px, 5.81vw, 72px) 24px clamp(84px, 11.29vw, 140px)", "display": "flex", "flexDirection": "column", "gap": "22px"}}>
           <nav aria-label="Breadcrumb" style={{"fontSize": "14px", "color": "#9FB0C2", "display": "flex", "gap": "8px"}}>
             <Link href="/" style={{"color": "#C5C8CD"}}>
               Home
@@ -85,18 +85,18 @@ export default function Page() {
               Contact
             </span>
           </nav>
-          <h1 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5vw, 68px)", "lineHeight": "1.02", "letterSpacing": "-0.03em"}}>
+          <h1 className="mg-h1" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "700", "fontSize": "clamp(40px, 5vw, 68px)", "lineHeight": "1.02", "letterSpacing": "-0.03em"}}>
             Let’s talk about your project.
           </h1>
-          <p style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "640px"}}>
+          <p className="mg-lead" style={{"margin": "0", "fontSize": "19px", "color": "#C5C8CD", "maxWidth": "640px"}}>
             Tell us what you need — we’ll reply within one working day with next steps.
           </p>
         </div>
       </section>
-      <section style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+      <section className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
         <div style={{"maxWidth": "1240px", "margin": "calc(-1 * clamp(48px, 7.1vw, 88px)) auto 0", "display": "flex", "flexWrap": "wrap", "gap": "24px", "alignItems": "flex-start"}}>
-          <form style={{"flex": "999 1 560px", "minWidth": "0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "clamp(22px, 3.23vw, 40px)", "boxSizing": "border-box", "display": "flex", "flexDirection": "column", "gap": "18px", "boxShadow": "0 20px 50px rgba(11,25,44,0.12)"}}>
-            <h2 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "28px", "letterSpacing": "-0.01em"}}>
+          <form className="mg-card" style={{"flex": "999 1 560px", "minWidth": "0", "background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "20px", "padding": "clamp(22px, 3.23vw, 40px)", "boxSizing": "border-box", "display": "flex", "flexDirection": "column", "gap": "18px", "boxShadow": "0 20px 50px rgba(11,25,44,0.12)"}}>
+            <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "28px", "letterSpacing": "-0.01em"}}>
               Send an enquiry
             </h2>
             <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", "gap": "16px"}}>
@@ -162,7 +162,7 @@ export default function Page() {
             </button>
           </form>
           <aside style={{"flex": "1 1 320px", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
-            <div style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "18px", "padding": "28px", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
+            <div className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "18px", "padding": "28px", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
               <div style={{"display": "flex", "flexDirection": "column", "gap": "4px"}}>
                 <span style={{"fontSize": "12px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "color": "#C5C8CD"}}>
                   Call
@@ -207,13 +207,13 @@ export default function Page() {
           </aside>
         </div>
       </section>
-      <section aria-labelledby="dept-contacts-heading" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+      <section aria-labelledby="dept-contacts-heading" className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "36px"}}>
           <div style={{"display": "flex", "flexDirection": "column", "gap": "14px", "maxWidth": "720px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>
               Department contacts
             </span>
-            <h2 id="dept-contacts-heading" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em"}}>
+            <h2 id="dept-contacts-heading" className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "clamp(30px, 3.4vw, 44px)", "lineHeight": "1.1", "letterSpacing": "-0.02em"}}>
               Reach the right team directly.
             </h2>
             <p style={{"margin": "0", "color": "#C5C8CD", "fontSize": "17px"}}>
@@ -222,7 +222,7 @@ export default function Page() {
           </div>
           <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fill, minmax(min(100%, 340px), 1fr))", "gap": "20px"}}>
             {departments.map((dept) => (
-              <article key={dept.title} style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "18px", "padding": "26px", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
+              <article key={dept.title} className="mg-card" style={{"background": "#102238", "border": "1px solid rgba(255,255,255,0.1)", "borderRadius": "18px", "padding": "26px", "display": "flex", "flexDirection": "column", "gap": "18px"}}>
                 <header style={{"display": "flex", "flexDirection": "column", "gap": "4px", "paddingBottom": "16px", "borderBottom": "1px solid rgba(255,255,255,0.1)"}}>
                   <h3 style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "21px", "letterSpacing": "-0.01em"}}>
                     {dept.title}
@@ -250,7 +250,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+      <section className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "flex", "flexDirection": "column", "gap": "14px"}}>
           <div style={{"height": "380px", "borderRadius": "20px", "overflow": "hidden", "background": "#13243B"}}>
             <iframe title="Magnifying Solutions Pvt. Ltd. on Google Maps" src="https://maps.google.com/maps?q=25.1698665,75.8479927&z=18&hl=en&output=embed" style={{"border": "0", "width": "100%", "height": "100%", "display": "block"}} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen>

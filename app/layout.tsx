@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import MobileActionBar from "@/components/MobileActionBar";
 
 export const metadata: Metadata = {
   title: "Magnifying Group — IT, Security & Hospitality Technology",
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <main>{children}</main>
           <SiteFooter />
         </div>
+        <MobileActionBar />
       </body>
     </html>
   );

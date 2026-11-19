@@ -9,6 +9,7 @@ export default function FaqItem({ question, answer, defaultOpen = false }: { que
       <button
         type="button"
         aria-expanded={open}
+        className="mg-faq-q"
         onClick={() => setOpen((o) => !o)}
         style={{ width: "100%", background: "transparent", border: 0, padding: "24px 0", minHeight: "44px", display: "flex", gap: "20px", justifyContent: "space-between", alignItems: "center", textAlign: "left", cursor: "pointer", color: "#FFFFFF", font: "inherit" }}
       >
@@ -20,7 +21,7 @@ export default function FaqItem({ question, answer, defaultOpen = false }: { que
           {open ? "−" : "+"}
         </span>
       </button>
-      {open && <p style={{ margin: 0, padding: "0 clamp(31px, 4.52vw, 56px) 26px 0", color: "#C5C8CD", fontSize: "16px" }}>{answer}</p>}
+      {open && <p className="mg-faq-a" style={{ margin: 0, padding: "0 clamp(31px, 4.52vw, 56px) 26px 0", color: "#C5C8CD", fontSize: "16px" }}>{answer}</p>}
     </>
   );
 }
