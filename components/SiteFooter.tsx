@@ -116,10 +116,7 @@ export default function SiteFooter() {
           </div>
           <div style={{"borderTop": "1px solid #1C3046", "paddingTop": "20px", "display": "flex", "flexWrap": "wrap", "gap": "12px", "justifyContent": "space-between", "color": "#9FB0C2"}}>
             <span>
-              © 2026 Magnifying Group Private Limited. All rights reserved. ·{" "}
-              <Link href="/image-credits" style={{"color": "#9FB0C2"}}>
-                Image credits
-              </Link>
+              © 2026 Magnifying Group Private Limited. All rights reserved.
             </span>
             <span>
               Kota, Rajasthan

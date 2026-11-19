@@ -7,7 +7,7 @@ const nextConfig = {
       { source: "/service-:slug.html", destination: "/services/:slug", permanent: true },
       { source: "/sol-:slug.html", destination: "/solutions/:slug", permanent: true },
       { source: "/insight-:slug.html", destination: "/insights/:slug", permanent: true },
-      { source: "/:page(about|careers|contact|faqs|hospitality|insights|services|team|image-credits).html", destination: "/:page", permanent: true },
+      { source: "/:page(about|careers|contact|faqs|hospitality|insights|services|team).html", destination: "/:page", permanent: true },
     ];
   },
 };

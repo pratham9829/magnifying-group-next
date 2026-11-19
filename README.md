@@ -17,7 +17,7 @@ npm start          # serve the production build → http://localhost:3000
 |---|---|
 | `app/layout.tsx` | Shared shell: fonts, global styles, header and footer on every page |
 | `app/page.tsx` | Home page |
-| `app/<page>/page.tsx` | About, Careers, Contact, FAQs, Hospitality, Insights, Services, Team, Image credits |
+| `app/<page>/page.tsx` | About, Careers, Contact, FAQs, Hospitality, Insights, Services, Team |
 | `app/services/<slug>/page.tsx` | The 10 service pages |
 | `app/solutions/[slug]/page.tsx` | **One template** for all 28 solution pages (content in `data/solutions.ts`) |
 | `app/insights/[slug]/page.tsx` | **One template** for all insight articles (content in `data/insights.ts`) |
@@ -46,4 +46,4 @@ Old static-site links keep working via redirects in `next.config.mjs`:
 ## Notes
 
 - The quote / contact forms have no backend yet; connect them to an API route or a form service before launch.
-- Most photos load from Wikimedia Commons; see `/image-credits` for licences.
+- Most photos load from Wikimedia Commons.
