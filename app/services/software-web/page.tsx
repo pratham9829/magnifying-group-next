@@ -49,7 +49,7 @@ export default function Page() {
               </a>
             </div>
           </div>
-          <div role="img" aria-label="Software & Website Development" className="mg-media" style={{"flex": "1 1 360px", "minHeight": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Software_developer_at_work_01.jpg/960px-Software_developer_at_work_01.jpg') center / cover no-repeat"}}>
+          <div role="img" aria-label="Software & Website Development" className="mg-media" style={{"flex": "1 1 360px", "minHeight": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/services/software-web.jpg') center / cover no-repeat"}}>
           </div>
         </div>
       </section>

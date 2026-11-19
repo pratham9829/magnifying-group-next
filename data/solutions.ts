@@ -389,7 +389,7 @@ export const solutions: Solution[] = [
       "name": "Software & Web Development",
       "href": "/services/software-web"
     },
-    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Software_developer_at_work_01.jpg/960px-Software_developer_at_work_01.jpg",
+    "heroImage": "/images/services/software-web.jpg",
     "siblings": [
       {
         "name": "Website Development",
@@ -941,7 +941,7 @@ export const solutions: Solution[] = [
       "name": "Software & Web Development",
       "href": "/services/software-web"
     },
-    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Software_developer_at_work_01.jpg/960px-Software_developer_at_work_01.jpg",
+    "heroImage": "/images/services/software-web.jpg",
     "siblings": [
       {
         "name": "Website Development",
@@ -1571,7 +1571,7 @@ export const solutions: Solution[] = [
       "name": "Software & Web Development",
       "href": "/services/software-web"
     },
-    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Software_developer_at_work_01.jpg/960px-Software_developer_at_work_01.jpg",
+    "heroImage": "/images/services/software-web.jpg",
     "siblings": [
       {
         "name": "Website Development",
@@ -1937,7 +1937,7 @@ export const solutions: Solution[] = [
       "name": "Software & Web Development",
       "href": "/services/software-web"
     },
-    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Software_developer_at_work_01.jpg/960px-Software_developer_at_work_01.jpg",
+    "heroImage": "/images/services/software-web.jpg",
     "siblings": [
       {
         "name": "Website Development",

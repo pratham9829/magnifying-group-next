@@ -48,7 +48,7 @@ export default function Page() {
               </a>
             </div>
           </div>
-          <div role="img" aria-label="Technical Consulting & Compliance" className="mg-media" style={{"flex": "1 1 360px", "minHeight": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg/960px-Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg') center / cover no-repeat"}}>
+          <div role="img" aria-label="Technical Consulting & Compliance" className="mg-media" style={{"flex": "1 1 360px", "minHeight": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/services/consulting.jpg') center / cover no-repeat"}}>
           </div>
         </div>
       </section>
