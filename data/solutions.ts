@@ -15,7 +15,21 @@ export type SolutionCard = {
 
 export type CardIcon =
   | "wrench" | "shield-check" | "clock" | "hotel" | "chart" | "phone" | "cloud"
-  | "refresh" | "globe" | "search" | "shield" | "clipboard" | "code";
+  | "refresh" | "globe" | "search" | "shield" | "clipboard" | "code"
+  | "server" | "monitor" | "printer" | "video" | "tv" | "zap" | "mail" | "wifi"
+  | "activity" | "network" | "key" | "bell" | "camera" | "database" | "laptop";
+
+/** Subject icon for each solution, used on the service-page solution covers. */
+export const solutionIcon: Record<string, CardIcon> = {
+  "server-storage-backup": "server", "computer-systems": "monitor", "printers-scanners": "printer",
+  "video-conferencing": "video", "display-projectors": "tv", "power-solutions-ups": "zap",
+  "firewall-utm": "shield", "endpoint-protection": "laptop", "email-security": "mail", "security-audit": "clipboard",
+  "website-development": "globe", "custom-software": "code", "seo-digital-marketing": "chart", "hosting-maintenance": "server",
+  "amc-plans": "wrench", "lan-wi-fi-networking": "wifi", "network-monitoring": "activity", "structured-cabling": "network",
+  "access-control": "key", "elv-solutions": "bell", "ip-camera-systems": "camera", "video-management-system": "monitor",
+  "backup-disaster-recovery": "database", "cloud-migration": "cloud", "email-collaboration": "mail",
+  "guest-wi-fi": "wifi", "hotel-av-iptv": "tv", "pms-server-setup": "hotel",
+};
 export type Solution = {
   slug: string; title: string; subtitle: string; metaTitle: string; metaDescription: string;
   parent: NavLink; heroImage: string; siblings: NavLink[]; eyebrow: string; heading: string; lead: string;

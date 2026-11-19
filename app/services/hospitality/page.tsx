@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
+import SolutionCover from "@/components/SolutionCover";
 
 export const metadata: Metadata = {
   title: "Professional Services for Hospitality — Magnifying Group",
@@ -69,8 +70,7 @@ export default function Page() {
               </h2>
               <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
                 <Link href="/solutions/guest-wi-fi" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Guest Wi-Fi" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%D0%90%D0%BD%D1%82%D0%B5%D0%BD%D0%B8_Ruckus_Wireless_ZoneFlex_R700%2C_indoor_access_point.jpg/960px-%D0%90%D0%BD%D1%82%D0%B5%D0%BD%D0%B8_Ruckus_Wireless_ZoneFlex_R700%2C_indoor_access_point.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="guest-wi-fi" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Guest Wi-Fi
@@ -81,8 +81,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/hotel-av-iptv" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Hotel AV & IPTV" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/TW_TP_%E5%8F%B0%E5%8C%97_Hotel_Metropolitan_Premier_Taipei_%E9%85%92%E5%BA%97%E6%88%BF%E9%96%93_hotel_room_TV_set_March_2024_R12S.jpg/960px-TW_TP_%E5%8F%B0%E5%8C%97_Hotel_Metropolitan_Premier_Taipei_%E9%85%92%E5%BA%97%E6%88%BF%E9%96%93_hotel_room_TV_set_March_2024_R12S.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="hotel-av-iptv" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Hotel AV &amp; IPTV
@@ -93,8 +92,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/pms-server-setup" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="PMS & Server Setup" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Reception_desk_at_Hotel_Holiday_Inn_Helsinki_City_Centre.jpg/960px-Reception_desk_at_Hotel_Holiday_Inn_Helsinki_City_Centre.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="pms-server-setup" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       PMS &amp; Server Setup

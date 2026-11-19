@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
+import SolutionCover from "@/components/SolutionCover";
 
 export const metadata: Metadata = {
   title: "CCTV Surveillance Solutions — Magnifying Group",
@@ -69,8 +70,7 @@ export default function Page() {
               </h2>
               <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
                 <Link href="/solutions/ip-camera-systems" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="IP Camera Systems" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Vandal_dome-style_security_camera_next_to_signage_on_exterior_of_Target_store.jpg/960px-Vandal_dome-style_security_camera_next_to_signage_on_exterior_of_Target_store.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="ip-camera-systems" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       IP Camera Systems
@@ -81,8 +81,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/video-management-system" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Video Management System" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://upload.wikimedia.org/wikipedia/commons/d/d8/Day_224_-_West_Midlands_Police_-_Football_Policing_-_Control_Room_%287752980890%29.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="video-management-system" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Video Management System
@@ -93,8 +92,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/access-control" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Access Control" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('/images/sol-access-control-1.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="access-control" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Access Control
@@ -105,8 +103,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/elv-solutions" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="ELV Solutions" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('/images/sol-elv-solutions-1.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="elv-solutions" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       ELV Solutions

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
+import SolutionCover from "@/components/SolutionCover";
 
 export const metadata: Metadata = {
   title: "Software & Website Development — Magnifying Group",
@@ -69,8 +70,7 @@ export default function Page() {
               </h2>
               <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
                 <Link href="/solutions/website-development" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Website Development" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Software_developer_at_work_02.jpg/960px-Software_developer_at_work_02.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="website-development" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Website Development
@@ -81,8 +81,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/custom-software" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Custom Software" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('/images/sol-custom-software-1.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="custom-software" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Custom Software
@@ -93,8 +92,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/seo-digital-marketing" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="SEO & Digital Marketing" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Interpreting_Ecommerce_Website_Analytics.jpg/960px-Interpreting_Ecommerce_Website_Analytics.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="seo-digital-marketing" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       SEO &amp; Digital Marketing
@@ -105,8 +103,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/hosting-maintenance" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Hosting & Maintenance" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/960px-Datacenter_Server_Racks_%2822370909788%29.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="hosting-maintenance" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Hosting &amp; Maintenance

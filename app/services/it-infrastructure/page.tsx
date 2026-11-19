@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
+import SolutionCover from "@/components/SolutionCover";
 
 export const metadata: Metadata = {
   title: "IT Infrastructure Solutions — Magnifying Group",
@@ -69,8 +70,7 @@ export default function Page() {
               </h2>
               <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
                 <Link href="/solutions/server-storage-backup" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Server, Storage & Backup" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/960px-Racks_Amravati_Data_Center.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="server-storage-backup" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Server, Storage &amp; Backup
@@ -81,8 +81,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/computer-systems" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Computer Systems" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('/images/sol-computer-systems-1.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="computer-systems" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Computer Systems
@@ -93,8 +92,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/printers-scanners" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Printers & Scanners" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imageRUNNER_ADVANCE_DX_C5860_Color_Laser_Multifunction_Printer_%26_Canon_imageRUNNER_ADVANCE_DX_C7770_Color_Laser_Multifunction_Printer.jpg/960px-Canon_imageRUNNER_ADVANCE_DX_C5860_Color_Laser_Multifunction_Printer_%26_Canon_imageRUNNER_ADVANCE_DX_C7770_Color_Laser_Multifunction_Printer.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="printers-scanners" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Printers &amp; Scanners
@@ -105,8 +103,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/video-conferencing" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Video Conferencing" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cisco_TelePresence_Conference_Room_-_Videoconference_%2817426258345%29.jpg/960px-Cisco_TelePresence_Conference_Room_-_Videoconference_%2817426258345%29.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="video-conferencing" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Video Conferencing
@@ -117,8 +114,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/display-projectors" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Display & Projectors" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('/images/sol-display-projectors-1.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="display-projectors" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Display &amp; Projectors
@@ -129,8 +125,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/power-solutions-ups" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Power Solutions (UPS)" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/UPS_-_uninterruptible_power_supply.JPG/960px-UPS_-_uninterruptible_power_supply.JPG') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="power-solutions-ups" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Power Solutions (UPS)

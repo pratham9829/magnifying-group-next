@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
+import SolutionCover from "@/components/SolutionCover";
 
 export const metadata: Metadata = {
   title: "Cybersecurity Solutions (iSecure) — Magnifying Group",
@@ -69,8 +70,7 @@ export default function Page() {
               </h2>
               <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
                 <Link href="/solutions/firewall-utm" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Firewall & UTM" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cisco_ASA_5510.jpg/960px-Cisco_ASA_5510.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="firewall-utm" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Firewall &amp; UTM
@@ -81,8 +81,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/endpoint-protection" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Endpoint Protection" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Secured_laptop.jpg/960px-Secured_laptop.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="endpoint-protection" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Endpoint Protection
@@ -93,8 +92,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/email-security" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Email Security" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Backlit_keyboard.jpg/960px-Backlit_keyboard.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="email-security" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Email Security
@@ -105,8 +103,7 @@ export default function Page() {
                   </div>
                 </Link>
                 <Link href="/solutions/security-audit" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <div role="img" aria-label="Security Audit" style={{"height": "130px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "13px", "background": "#13243B url('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hacker_typing_on_a_Linux_laptop_full_of_stickers.jpg/960px-Hacker_typing_on_a_Linux_laptop_full_of_stickers.jpg') center / cover no-repeat"}}>
-                  </div>
+                  <SolutionCover slug="security-audit" />
                   <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
                     <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
                       Security Audit
