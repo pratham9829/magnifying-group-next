@@ -73,7 +73,7 @@ export default function Page() {
           <dl style={{ margin: "8px 0 0", display: "flex", flexWrap: "wrap", gap: "16px 48px" }}>
             {[
               { k: "5000+", v: "Happy clients" },
-              { k: `${sectors.length}`, v: "Sectors served" },
+              { k: "20+", v: "Sectors served" },
               { k: "2013", v: "Delivering since" },
             ].map((s) => (
               <div key={s.v} style={{ display: "flex", flexDirection: "column-reverse", gap: "2px" }}>

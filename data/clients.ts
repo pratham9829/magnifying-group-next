@@ -35,7 +35,6 @@ export const sectorBlurb: Record<Sector, string> = {
 
 export const clients: Client[] = [
   { name: "DCM Shriram", detail: "Kota", sector: "Industry & manufacturing", logo: "/images/clients/dcm-shriram.png", plate: "#0090C9" },
-  { name: "Sudarshan Industries", sector: "Industry & manufacturing", logo: "/images/clients/sudarshan.png" },
   { name: "Shiv Edibles", detail: "Shiv Group Industries", sector: "Food & beverages", logo: "/images/clients/shiv-group.png" },
   { name: "Kota Fresh", detail: "Dairy", sector: "Food & beverages", logo: "/images/clients/kota-fresh.webp" },
   { name: "Pingaksh Beverages Pvt. Ltd.", sector: "Food & beverages", logo: "/images/clients/pingaksh.jpg" },
