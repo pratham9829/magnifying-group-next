@@ -879,7 +879,7 @@ export const solutions: Solution[] = [
       "name": "Hospitality Services",
       "href": "/services/hospitality"
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mumbai.in_Taj_Hotel_Lobby_-_panoramio.jpg",
+    "heroImage": "/images/services/hospitality.jpg",
     "siblings": [
       {
         "name": "Guest Wi-Fi",
@@ -1011,7 +1011,7 @@ export const solutions: Solution[] = [
       "name": "Hospitality Services",
       "href": "/services/hospitality"
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mumbai.in_Taj_Hotel_Lobby_-_panoramio.jpg",
+    "heroImage": "/images/services/hospitality.jpg",
     "siblings": [
       {
         "name": "Guest Wi-Fi",
@@ -1283,7 +1283,7 @@ export const solutions: Solution[] = [
       "name": "Hospitality Services",
       "href": "/services/hospitality"
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mumbai.in_Taj_Hotel_Lobby_-_panoramio.jpg",
+    "heroImage": "/images/services/hospitality.jpg",
     "siblings": [
       {
         "name": "Guest Wi-Fi",

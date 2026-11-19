@@ -49,7 +49,7 @@ export default function Page() {
               </a>
             </div>
           </div>
-          <div role="img" aria-label="Professional Services for Hospitality" className="mg-media" style={{"flex": "1 1 360px", "minHeight": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('https://upload.wikimedia.org/wikipedia/commons/d/dd/Mumbai.in_Taj_Hotel_Lobby_-_panoramio.jpg') center / cover no-repeat"}}>
+          <div role="img" aria-label="Professional Services for Hospitality" className="mg-media" style={{"flex": "1 1 360px", "minHeight": "300px", "borderRadius": "16px", "display": "flex", "alignItems": "center", "justifyContent": "center", "fontSize": "14px", "background": "#13243B url('/images/services/hospitality.jpg') center / cover no-repeat"}}>
           </div>
         </div>
       </section>
