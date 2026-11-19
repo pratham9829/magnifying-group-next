@@ -89,7 +89,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)"}}>
+      <section id="vision-mission" aria-label="Vision and mission" className="mg-px mg-pb" style={{"padding": "0 24px clamp(62px, 8.39vw, 104px)", "scrollMarginTop": "110px"}}>
         <div style={{"maxWidth": "1240px", "margin": "0 auto", "display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", "gap": "20px"}}>
           <div className="mg-card" style={{"background": "#08111F", "color": "#FFFFFF", "borderRadius": "20px", "padding": "clamp(24px, 3.55vw, 44px)", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
             <span style={{"fontSize": "13px", "fontWeight": "600", "letterSpacing": "0.12em", "textTransform": "uppercase", "background": "linear-gradient(270deg, #5CB0E9 0%, #3D72FC 100%)", "WebkitBackgroundClip": "text", "backgroundClip": "text", "WebkitTextFillColor": "transparent"}}>

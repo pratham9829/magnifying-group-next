@@ -134,7 +134,7 @@ export default function SiteHeader() {
     } else {
       root.classList.remove("mg-menu-open");
       document.body.style.overflow = "";
-      if (wasOpen.current) toggleRef.current?.focus();
+      if (wasOpen.current) toggleRef.current?.focus({ preventScroll: true });
     }
     wasOpen.current = mobileOpen;
     return () => {
@@ -192,6 +192,13 @@ export default function SiteHeader() {
     color: active === s ? "#FFFFFF" : "#C5C8CD",
   });
   const stop = (e: MouseEvent) => e.stopPropagation();
+  // Same-page links (e.g. /about#vision-mission while on /about) don't change
+  // the pathname, so close menus on click instead of waiting for navigation.
+  const closeAll = () => {
+    setOpen(null);
+    setMobileOpen(false);
+    setMobileSection(null);
+  };
   const current = services[svc];
 
   return (
@@ -291,7 +298,7 @@ export default function SiteHeader() {
                   {expanded && (
                     <div id={`mg-sub-${item.key}`} className="mg-menu-sub">
                       {item.links.map((l) => (
-                        <Link key={l.name + l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined}>{l.name}</Link>
+                        <Link key={l.name + l.href} href={l.href} onClick={closeAll} aria-current={pathname === l.href ? "page" : undefined}>{l.name}</Link>
                       ))}
                     </div>
                   )}
@@ -315,7 +322,7 @@ export default function SiteHeader() {
         {open === "company" && (
           <div onClick={stop} style={{ ...panelBox, left: "270px" }}>
             {companyLinks.map((l) => (
-              <Link key={l.name} href={l.href} style={panelLink}>{l.name}</Link>
+              <Link key={l.name} href={l.href} onClick={closeAll} style={panelLink}>{l.name}</Link>
             ))}
           </div>
         )}

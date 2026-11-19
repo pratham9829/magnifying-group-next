@@ -8,6 +8,7 @@ const LINK_GROUPS: { title: string; links: FooterLink[] }[] = [
     title: "Company",
     links: [
       { label: "About us", href: "/about" },
+      { label: "Vision & mission", href: "/about#vision-mission" },
       { label: "Team", href: "/team" },
       { label: "Our branches", href: "/branches" },
       { label: "Careers", href: "/careers" },
