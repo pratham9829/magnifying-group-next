@@ -1,6 +1,13 @@
 import type { NavLink } from "./navigation";
 
-export type SolutionCard = { name: string; tagline: string; description: string; image: string };
+export type SolutionCard = {
+  name: string;
+  tagline: string;
+  description: string;
+  image: string;
+  /** Brand logo (path under /public). When set, the card shows the logo on a white panel instead of `image`. */
+  logo?: string;
+};
 export type Solution = {
   slug: string; title: string; subtitle: string; metaTitle: string; metaDescription: string;
   parent: NavLink; heroImage: string; siblings: NavLink[]; eyebrow: string; heading: string; lead: string;
@@ -305,19 +312,22 @@ export const solutions: Solution[] = [
         "name": "Dell",
         "tagline": "Reliable business desktops and laptops",
         "description": "OptiPlex, Latitude and Vostro ranges with on-site warranty options. Suited to offices that want long-life machines with easy servicing.",
-        "image": "/images/sol-computer-systems-1.jpg"
+        "image": "/images/sol-computer-systems-1.jpg",
+        "logo": "/images/partners/dell.png"
       },
       {
         "name": "HP",
         "tagline": "Business PCs and all-in-ones",
         "description": "ProDesk, EliteBook and all-in-one models for front desks, back offices and managers, with strong security features built in.",
-        "image": "/images/sol-computer-systems-2.jpg"
+        "image": "/images/sol-computer-systems-2.jpg",
+        "logo": "/images/partners/hp.svg"
       },
       {
         "name": "Lenovo",
         "tagline": "ThinkPad and ThinkCentre range",
         "description": "Durable keyboards, compact desktops and great value for bulk rollouts in offices, labs and training rooms.",
-        "image": "/images/sol-computer-systems-3.jpg"
+        "image": "/images/sol-computer-systems-3.jpg",
+        "logo": "/images/partners/lenovo.svg"
       }
     ],
     "related": [
@@ -447,19 +457,22 @@ export const solutions: Solution[] = [
         "name": "Epson",
         "tagline": "Bright, dependable projection",
         "description": "3LCD projectors for meeting rooms, banquet halls and classrooms, from portable units to high-lumen laser models.",
-        "image": "/images/sol-display-projectors-1.jpg"
+        "image": "/images/sol-display-projectors-1.jpg",
+        "logo": "/images/partners/epson.svg"
       },
       {
         "name": "BenQ",
         "tagline": "Interactive displays and projectors",
         "description": "Interactive flat panels and projectors with wireless presentation, ideal for boardrooms, training centres and schools.",
-        "image": "/images/sol-display-projectors-2.jpg"
+        "image": "/images/sol-display-projectors-2.jpg",
+        "logo": "/images/brands/benq.svg"
       },
       {
         "name": "LG",
         "tagline": "Commercial displays and video walls",
         "description": "Digital signage, hospitality TVs and narrow-bezel video walls for lobbies, restaurants and control rooms.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E8%8A%B1%E6%BC%BEHana%E5%B1%95%E6%BC%94%E7%A9%BA%E9%96%93%28HanaSpace_LED-Video-Wall-Systems%29.jpg"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E8%8A%B1%E6%BC%BEHana%E5%B1%95%E6%BC%94%E7%A9%BA%E9%96%93%28HanaSpace_LED-Video-Wall-Systems%29.jpg",
+        "logo": "/images/partners/lg.svg"
       }
     ],
     "related": [
@@ -1294,19 +1307,22 @@ export const solutions: Solution[] = [
         "name": "APC by Schneider Electric",
         "tagline": "Trusted UPS for IT loads",
         "description": "Back-UPS and Smart-UPS ranges that protect PCs, servers and network racks from outages and voltage spikes.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/UPS_-_uninterruptible_power_supply.JPG/960px-UPS_-_uninterruptible_power_supply.JPG"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/UPS_-_uninterruptible_power_supply.JPG/960px-UPS_-_uninterruptible_power_supply.JPG",
+        "logo": "/images/brands/apc.svg"
       },
       {
         "name": "Vertiv",
         "tagline": "Online UPS for critical systems",
         "description": "Double-conversion UPS systems for server rooms, data centres and hotel back offices that cannot afford downtime.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/MGE_Uninterruptible_Power_Supply_at_NERSC.jpg/960px-MGE_Uninterruptible_Power_Supply_at_NERSC.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/MGE_Uninterruptible_Power_Supply_at_NERSC.jpg/960px-MGE_Uninterruptible_Power_Supply_at_NERSC.jpg",
+        "logo": "/images/brands/vertiv.svg"
       },
       {
         "name": "Luminous",
         "tagline": "Inverters and UPS for everyday power",
         "description": "Cost-effective power backup for offices, shops and homes, with wide service coverage across India.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Schneider_Electric_APC_Back-UPS_1100VA_%28India%29_2025.jpg/960px-Schneider_Electric_APC_Back-UPS_1100VA_%28India%29_2025.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Schneider_Electric_APC_Back-UPS_1100VA_%28India%29_2025.jpg/960px-Schneider_Electric_APC_Back-UPS_1100VA_%28India%29_2025.jpg",
+        "logo": "/images/brands/luminous.svg"
       }
     ],
     "related": [
@@ -1369,19 +1385,22 @@ export const solutions: Solution[] = [
         "name": "HP",
         "tagline": "Business laser printers and MFPs",
         "description": "Fast, secure LaserJet printers and multifunction devices for front offices, accounts teams and busy shared spaces.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imageRUNNER_ADVANCE_DX_C5860_Color_Laser_Multifunction_Printer_%26_Canon_imageRUNNER_ADVANCE_DX_C7770_Color_Laser_Multifunction_Printer.jpg/960px-Canon_imageRUNNER_ADVANCE_DX_C5860_Color_Laser_Multifunction_Printer_%26_Canon_imageRUNNER_ADVANCE_DX_C7770_Color_Laser_Multifunction_Printer.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imageRUNNER_ADVANCE_DX_C5860_Color_Laser_Multifunction_Printer_%26_Canon_imageRUNNER_ADVANCE_DX_C7770_Color_Laser_Multifunction_Printer.jpg/960px-Canon_imageRUNNER_ADVANCE_DX_C5860_Color_Laser_Multifunction_Printer_%26_Canon_imageRUNNER_ADVANCE_DX_C7770_Color_Laser_Multifunction_Printer.jpg",
+        "logo": "/images/partners/hp.svg"
       },
       {
         "name": "Canon",
         "tagline": "Multifunction copiers and scanners",
         "description": "imageRUNNER copiers and document scanners for high-volume printing, scanning and digitising records.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Laser_printer_7_%288657124662%29.jpg/960px-Laser_printer_7_%288657124662%29.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Laser_printer_7_%288657124662%29.jpg/960px-Laser_printer_7_%288657124662%29.jpg",
+        "logo": "/images/partners/canon.svg"
       },
       {
         "name": "Brother",
         "tagline": "Compact and economical printing",
         "description": "Reliable mono and colour printers with low running costs, ideal for small offices and reception desks.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg/960px-Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg/960px-Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg",
+        "logo": "/images/brands/brother.svg"
       }
     ],
     "related": [
@@ -1578,19 +1597,22 @@ export const solutions: Solution[] = [
         "name": "Dell PowerEdge",
         "tagline": "Versatile rack and tower servers",
         "description": "From single-tower servers for small offices to dense rack systems for virtualisation and databases.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/960px-Racks_Amravati_Data_Center.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/960px-Racks_Amravati_Data_Center.jpg",
+        "logo": "/images/partners/dell.png"
       },
       {
         "name": "HPE ProLiant",
         "tagline": "Secure, manageable servers",
         "description": "Servers with built-in iLO remote management and strong security, suited to PMS, ERP and file-server workloads.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/CiscoUCS.JPG/960px-CiscoUCS.JPG"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/CiscoUCS.JPG/960px-CiscoUCS.JPG",
+        "logo": "/images/brands/hpe.svg"
       },
       {
         "name": "QNAP",
         "tagline": "Flexible NAS storage",
         "description": "Network storage for file sharing, backups and CCTV archives, with snapshot protection against ransomware.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Synology_nas_413j_front_open.jpg/960px-Synology_nas_413j_front_open.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Synology_nas_413j_front_open.jpg/960px-Synology_nas_413j_front_open.jpg",
+        "logo": "/images/brands/qnap.svg"
       }
     ],
     "related": [
@@ -1720,19 +1742,22 @@ export const solutions: Solution[] = [
         "name": "Poly",
         "tagline": "Clear audio and video for every room",
         "description": "Video bars, speakerphones and headsets that make meetings sound and look professional on Teams, Zoom and Meet.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cisco_TelePresence_Conference_Room_-_Videoconference_%2817426258345%29.jpg/960px-Cisco_TelePresence_Conference_Room_-_Videoconference_%2817426258345%29.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cisco_TelePresence_Conference_Room_-_Videoconference_%2817426258345%29.jpg/960px-Cisco_TelePresence_Conference_Room_-_Videoconference_%2817426258345%29.jpg",
+        "logo": "/images/brands/poly.svg"
       },
       {
         "name": "Logitech",
         "tagline": "Simple meeting-room kits",
         "description": "Plug-and-play cameras and room solutions that turn any meeting room into a video room in minutes.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Video_conference_room_%283570807285%29.jpg/960px-Video_conference_room_%283570807285%29.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Video_conference_room_%283570807285%29.jpg/960px-Video_conference_room_%283570807285%29.jpg",
+        "logo": "/images/brands/logitech.svg"
       },
       {
         "name": "Yealink",
         "tagline": "Feature-rich and great value",
         "description": "All-in-one video bars, touch panels and IP phones for huddle rooms, boardrooms and hybrid offices.",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Global-corporate-video-call-in-meeting-room-with-d-2025-02-11-16-23-09-utc.jpg/960px-Global-corporate-video-call-in-meeting-room-with-d-2025-02-11-16-23-09-utc.jpg"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Global-corporate-video-call-in-meeting-room-with-d-2025-02-11-16-23-09-utc.jpg/960px-Global-corporate-video-call-in-meeting-room-with-d-2025-02-11-16-23-09-utc.jpg",
+        "logo": "/images/brands/yealink.png"
       }
     ],
     "related": [

@@ -69,7 +69,14 @@ export default async function SolutionPage({ params }: Params) {
         <div style={{ maxWidth: "1240px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "24px" }}>
           {s.cards.map((card, i) => (
             <div key={card.name} style={{ display: "flex", flexWrap: "wrap", background: "#102238", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "20px", overflow: "hidden", flexDirection: i % 2 ? "row-reverse" : "row" }}>
-              <div role="img" aria-label={`${card.name} — ${s.title}`} style={{ flex: "1 1 340px", minHeight: "260px", background: `#102238 url('${card.image}') center / cover no-repeat` }} />
+              {card.logo ? (
+                <div style={{ flex: "1 1 340px", minHeight: "260px", background: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center", padding: "40px", boxSizing: "border-box" }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={card.logo} alt={`${card.name} logo`} loading="lazy" style={{ display: "block", width: "auto", height: "auto", maxWidth: "min(78%, 300px)", maxHeight: "120px", objectFit: "contain" }} />
+                </div>
+              ) : (
+                <div role="img" aria-label={`${card.name} — ${s.title}`} style={{ flex: "1 1 340px", minHeight: "260px", background: `#102238 url('${card.image}') center / cover no-repeat` }} />
+              )}
               <div style={{ flex: "999 1 480px", minWidth: 0, padding: "clamp(22px, 3.23vw, 40px)", display: "flex", flexDirection: "column", gap: "14px", justifyContent: "center" }}>
                 <span style={{ fontWeight: 700, color: "#5CB0E9", fontSize: "15px" }}>{String(i + 1).padStart(2, "0")}</span>
                 <span style={{ fontWeight: 700, fontSize: "34px", letterSpacing: "-0.02em", lineHeight: 1.05 }}>{card.name}</span>
