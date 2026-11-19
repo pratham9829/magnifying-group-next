@@ -219,7 +219,7 @@ export default function Page() {
               Gaurav Jain founded Magnifying Group in Kota in 2013 with a simple belief: hotels and growing businesses deserve enterprise-grade technology and one accountable partner to call. He leads the company's strategy, OEM relationships and key hospitality projects, and still gets involved in solution design for clients across India.
             </p>
             <Link href="/team" style={{"fontWeight": "600", "minHeight": "44px", "display": "inline-flex", "alignItems": "center"}}>
-              Meet the team →
+              Read founder profile →
             </Link>
           </div>
         </div>

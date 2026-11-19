@@ -11,7 +11,7 @@ export const companyLinks: NavLink[] = [
     "href": "/about#vision-mission"
   },
   {
-    "name": "Our team",
+    "name": "Our founder",
     "href": "/team"
   },
   {

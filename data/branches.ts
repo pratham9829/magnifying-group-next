@@ -157,6 +157,7 @@ export const branches: Branch[] = [
     address: ["H1-514 (E), Indraprastha Industrial Area,", "Road No. 7, Kota (Raj.) 324007"],
     phones: ["8387000010"],
     email: "factory@magnifyinggroup.com",
+    cover: { src: "/images/branches/indraprastha-warehouse.jpg", alt: "Magnifying Group factory and warehouse building, Indraprastha Industrial Area, Kota", position: "center 42%" },
     logo: groupLogo,
     about: [
       "Our facility at H1-514 (E), Indraprastha Industrial Area is Magnifying Group's warehouse. Stock for all our branches is received, stored and dispatched from here: IT products, home appliances, power backup, safes and commercial displays.",
