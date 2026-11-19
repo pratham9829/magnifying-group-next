@@ -94,7 +94,7 @@ export const branches: Branch[] = [
     summary: "Exclusive Godrej brand outlet (EBO) for TVs, ACs, washing machines, refrigerators and more.",
     address: ["36-B, Mahaveer Nagar-II,", "Kota (Raj.) 324005"],
     phones: ["7374006428"],
-    email: "store@magnifyinggroup.com",
+    email: "godrejebo@magnifyinggroup.com",
     cover: { src: "/images/branches/godrej-inspired-hub.webp", alt: "Godrej Inspired Hub showroom, Kota", position: "center top" },
     logo: { src: "/images/partners/godrej.png", alt: "Godrej", plate: "light" },
     about: [
