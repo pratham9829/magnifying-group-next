@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
-import { companyLinks, insightsLinks, services } from "@/data/navigation";
+import { companyLinks, services } from "@/data/navigation";
 
-type Menu = "company" | "services" | "insights" | null;
-type Section = "company" | "services" | "hospitality" | "insights" | "faqs" | "contact" | null;
+type Menu = "company" | "services" | null;
+type Section = "company" | "services" | "hospitality" | "work" | "faqs" | "contact" | null;
 
 const BLUE = "#5CB0E9";
 const GRAD_PRIMARY = "linear-gradient(270deg, #FA5674 0%, #6065D4 100%)";
@@ -79,7 +79,7 @@ function sectionFor(path: string): Section {
   if (/^\/(about|team|careers|branches)/.test(path)) return "company";
   if (/^\/(services|solutions)/.test(path)) return "services";
   if (path.startsWith("/hospitality")) return "hospitality";
-  if (path.startsWith("/insights")) return "insights";
+  if (path.startsWith("/our-work")) return "work";
   if (path.startsWith("/faqs")) return "faqs";
   if (path.startsWith("/contact")) return "contact";
   return null;
@@ -229,9 +229,7 @@ export default function SiteHeader() {
               Services<Chevron open={open === "services"} />
             </button>
             <Link href="/hospitality" aria-current={active === "hospitality" ? "page" : undefined} style={itemStyle("hospitality")}>Hospitality</Link>
-            <button type="button" aria-expanded={open === "insights"} onClick={toggle("insights")} style={itemStyle("insights")}>
-              Insights<Chevron open={open === "insights"} />
-            </button>
+            <Link href="/our-work" aria-current={active === "work" ? "page" : undefined} style={itemStyle("work")}>Our work</Link>
             <Link href="/faqs" aria-current={active === "faqs" ? "page" : undefined} style={itemStyle("faqs")}>FAQs</Link>
             <Link href="/contact" aria-current={active === "contact" ? "page" : undefined} style={itemStyle("contact")}>Contact</Link>
           </nav>
@@ -273,7 +271,7 @@ export default function SiteHeader() {
               { kind: "group", key: "company", label: "Company", links: companyLinks },
               { kind: "group", key: "services", label: "Services", links: [{ name: "All services", href: "/services" }, ...services] },
               { kind: "link", key: "hospitality", label: "Hospitality", href: "/hospitality" },
-              { kind: "group", key: "insights", label: "Insights", links: insightsLinks },
+              { kind: "link", key: "work", label: "Our work", href: "/our-work" },
               { kind: "link", key: "faqs", label: "FAQs", href: "/faqs" },
               { kind: "link", key: "contact", label: "Contact", href: "/contact" },
             ] as const).map((item, i) => {
@@ -323,14 +321,6 @@ export default function SiteHeader() {
           <div onClick={stop} style={{ ...panelBox, left: "270px" }}>
             {companyLinks.map((l) => (
               <Link key={l.name} href={l.href} onClick={closeAll} style={panelLink}>{l.name}</Link>
-            ))}
-          </div>
-        )}
-
-        {open === "insights" && (
-          <div onClick={stop} style={{ ...panelBox, left: "560px" }}>
-            {insightsLinks.map((l) => (
-              <Link key={l.name} href={l.href} style={panelLink}>{l.name}</Link>
             ))}
           </div>
         )}

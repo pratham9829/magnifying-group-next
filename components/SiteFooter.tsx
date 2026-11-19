@@ -12,7 +12,7 @@ const LINK_GROUPS: { title: string; links: FooterLink[] }[] = [
       { label: "Our founder", href: "/team" },
       { label: "Our branches", href: "/branches" },
       { label: "Careers", href: "/careers" },
-      { label: "Insights", href: "/insights" },
+      { label: "Our work", href: "/our-work" },
     ],
   },
   {

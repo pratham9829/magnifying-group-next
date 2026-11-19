@@ -24,17 +24,6 @@ export const companyLinks: NavLink[] = [
   }
 ];
 
-export const insightsLinks: NavLink[] = [
-  {
-    "name": "News",
-    "href": "/insights"
-  },
-  {
-    "name": "Blog",
-    "href": "/insights"
-  }
-];
-
 export const services: Service[] = [
   {
     "name": "IT Infrastructure",
