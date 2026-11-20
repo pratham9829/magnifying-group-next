@@ -49,14 +49,11 @@ const EMAIL_GENERAL = { label: "info@magnifyinggroup.com", href: "mailto:info@ma
 const ADDRESS = "349, Shopping Centre, Near Jain Mandir, Kota (Raj.) 324007";
 const TAGLINE = "Empowering hotels & enterprises with IT, security and digital solutions since 2013.";
 
-/**
- * Social profiles. Replace each `href` with the real profile URL.
- * Until then they point to "#" (no navigation away from the page).
- */
+/** Social profiles shown in the footer (open in a new tab). */
 const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
   {
     label: "Instagram",
-    href: "#",
+    href: "https://www.instagram.com/msplhub/",
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
         <rect x="3" y="3" width="18" height="18" rx="5" />
@@ -67,7 +64,7 @@ const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
   },
   {
     label: "Facebook",
-    href: "#",
+    href: "https://www.facebook.com/profile.php?id=61591811339548",
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v8h4v-8h3l1-4h-4V9c0-.55.45-1 1-1z" />
@@ -76,7 +73,7 @@ const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
   },
   {
     label: "LinkedIn",
-    href: "#",
+    href: "https://www.linkedin.com/in/magnifying-solutions-pvt-ltd-40135b451/",
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <circle cx="5" cy="5" r="2.2" />
@@ -86,7 +83,7 @@ const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
   },
   {
     label: "Threads",
-    href: "#",
+    href: "https://www.threads.com/@msplhub",
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
         <path d="M17.6 7.6C16.4 5.3 14.4 4 12 4 7.6 4 5 7.2 5 12s2.6 8 7 8c3.3 0 5.8-1.8 6.3-4.7.5-3.1-1.6-4.9-4.9-4.9-2.6 0-4.1 1.3-4.1 3 0 1.6 1.4 2.6 3.2 2.5 2.4-.1 3.6-1.9 3.6-5.4" />
@@ -95,7 +92,7 @@ const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
   },
   {
     label: "X (Twitter)",
-    href: "#",
+    href: "https://x.com/Magnifyingsolu",
     icon: (
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M17.8 2.5h3.3l-7.2 8.2 8.5 10.8h-6.6l-5.2-6.7-5.9 6.7H1.4l7.7-8.8L1 2.5h6.8l4.7 6.1zm-1.2 17.1h1.8L6.6 4.3H4.7z" />
@@ -104,7 +101,7 @@ const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
   },
   {
     label: "YouTube",
-    href: "#",
+    href: "https://www.youtube.com/@MagnifyingSolutions-p2l",
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path fillRule="evenodd" d="M22.5 7.2a2.9 2.9 0 0 0-2-2C18.6 4.7 12 4.7 12 4.7s-6.6 0-8.5.5a2.9 2.9 0 0 0-2 2A30 30 0 0 0 1 12a30 30 0 0 0 .5 4.8 2.9 2.9 0 0 0 2 2c1.9.5 8.5.5 8.5.5s6.6 0 8.5-.5a2.9 2.9 0 0 0 2-2A30 30 0 0 0 23 12a30 30 0 0 0-.5-4.8zM9.8 15.1V8.9l5.4 3.1z" />
