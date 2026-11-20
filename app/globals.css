@@ -684,6 +684,37 @@ dialog textarea:focus {
   color: #e9eef3;
 }
 
+.mg-foot-social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mg-foot-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid #1c3046;
+  background: #102238;
+  color: #c5c8cd;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.mg-foot-social a:hover,
+.mg-foot-social a:focus-visible {
+  background: linear-gradient(270deg, #5cb0e9 0%, #3d72fc 100%);
+  border-color: transparent;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
 .mg-foot-mobile { display: none; }
 
 @media (max-width: 640px) {

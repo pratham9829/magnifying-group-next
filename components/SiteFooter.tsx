@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 type FooterLink = { label: string; href: string; external?: boolean };
 
@@ -48,6 +48,84 @@ const EMAIL = { label: "enquiry@magnifyinggroup.com", href: "mailto:enquiry@magn
 const EMAIL_GENERAL = { label: "info@magnifyinggroup.com", href: "mailto:info@magnifyinggroup.com" };
 const ADDRESS = "349, Shopping Centre, Near Jain Mandir, Kota (Raj.) 324007";
 const TAGLINE = "Empowering hotels & enterprises with IT, security and digital solutions since 2013.";
+
+/**
+ * Social profiles. Replace each `href` with the real profile URL.
+ * Until then they point to "#" (no navigation away from the page).
+ */
+const SOCIAL: { label: string; href: string; icon: ReactNode }[] = [
+  {
+    label: "Instagram",
+    href: "#",
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+      </svg>
+    ),
+  },
+  {
+    label: "Facebook",
+    href: "#",
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v8h4v-8h3l1-4h-4V9c0-.55.45-1 1-1z" />
+      </svg>
+    ),
+  },
+  {
+    label: "LinkedIn",
+    href: "#",
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <circle cx="5" cy="5" r="2.2" />
+        <path d="M3 9h4v12H3zM10 9h3.8v1.7c.6-1 1.9-2 3.9-2 3.3 0 4.3 2.1 4.3 5.3V21h-4v-6.2c0-1.5-.3-2.8-1.9-2.8-1.7 0-2.1 1.2-2.1 2.8V21h-4z" />
+      </svg>
+    ),
+  },
+  {
+    label: "Threads",
+    href: "#",
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+        <path d="M17.6 7.6C16.4 5.3 14.4 4 12 4 7.6 4 5 7.2 5 12s2.6 8 7 8c3.3 0 5.8-1.8 6.3-4.7.5-3.1-1.6-4.9-4.9-4.9-2.6 0-4.1 1.3-4.1 3 0 1.6 1.4 2.6 3.2 2.5 2.4-.1 3.6-1.9 3.6-5.4" />
+      </svg>
+    ),
+  },
+  {
+    label: "X (Twitter)",
+    href: "#",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.8 2.5h3.3l-7.2 8.2 8.5 10.8h-6.6l-5.2-6.7-5.9 6.7H1.4l7.7-8.8L1 2.5h6.8l4.7 6.1zm-1.2 17.1h1.8L6.6 4.3H4.7z" />
+      </svg>
+    ),
+  },
+  {
+    label: "YouTube",
+    href: "#",
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path fillRule="evenodd" d="M22.5 7.2a2.9 2.9 0 0 0-2-2C18.6 4.7 12 4.7 12 4.7s-6.6 0-8.5.5a2.9 2.9 0 0 0-2 2A30 30 0 0 0 1 12a30 30 0 0 0 .5 4.8 2.9 2.9 0 0 0 2 2c1.9.5 8.5.5 8.5.5s6.6 0 8.5-.5a2.9 2.9 0 0 0 2-2A30 30 0 0 0 23 12a30 30 0 0 0-.5-4.8zM9.8 15.1V8.9l5.4 3.1z" />
+      </svg>
+    ),
+  },
+];
+
+function SocialLinks() {
+  return (
+    <ul className="mg-foot-social" aria-label="Follow Magnifying Group">
+      {SOCIAL.map((s) => (
+        <li key={s.label}>
+          <a href={s.href} aria-label={s.label} title={s.label} {...(s.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+            {s.icon}
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 function FooterAnchor({ link, className, style }: { link: FooterLink; className?: string; style?: CSSProperties }) {
   return link.external ? (
@@ -194,8 +272,9 @@ export default function SiteFooter() {
             <span key={c} className="mg-foot-chip">{c}</span>
           ))}
         </div>
-        <div className="mg-foot-bottom" style={{ borderTop: "1px solid #1C3046", paddingTop: "20px", display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "space-between", color: "#9FB0C2" }}>
+        <div className="mg-foot-bottom" style={{ borderTop: "1px solid #1C3046", paddingTop: "20px", display: "flex", flexWrap: "wrap", gap: "16px", justifyContent: "space-between", alignItems: "center", color: "#9FB0C2" }}>
           <span>© 2026 Magnifying Group Private Limited. All rights reserved.</span>
+          <SocialLinks />
           <span>Kota, Rajasthan</span>
         </div>
       </div>
