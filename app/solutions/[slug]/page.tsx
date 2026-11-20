@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import ContactCta from "@/components/ContactCta";
 import CardMedia from "@/components/CardMedia";
 import { getSolution, solutions } from "@/data/solutions";
+import JsonLd from "@/components/JsonLd";
+import { absUrl, ORG_ID } from "@/lib/site";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -23,8 +25,40 @@ export default async function SolutionPage({ params }: Params) {
   const s = getSolution((await params).slug);
   if (!s) notFound();
 
+  const url = absUrl(`/solutions/${s.slug}`);
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: s.title,
+        description: s.metaDescription,
+        url,
+        image: absUrl(s.heroImage),
+        serviceType: s.parent.name,
+        provider: { "@id": ORG_ID },
+        areaServed: [{ "@type": "City", name: "Kota" }, { "@type": "State", name: "Rajasthan" }, { "@type": "Country", name: "India" }],
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: s.title,
+          itemListElement: s.cards.map((c) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: c.name, description: c.tagline } })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: absUrl("/") },
+          { "@type": "ListItem", position: 2, name: s.parent.name, item: absUrl(s.parent.href) },
+          { "@type": "ListItem", position: 3, name: s.title, item: url },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
+      <JsonLd data={schema} />
       <section style={{ background: `${HERO_OVERLAY}, url('${s.heroImage}') center / cover no-repeat, #08111F`, color: "#FFFFFF" }}>
         <div className="mg-px mg-pt mg-pb" style={{ maxWidth: "1240px", margin: "0 auto", padding: "clamp(35px, 5.16vw, 64px) 24px clamp(40px, 5.81vw, 72px)", display: "flex", flexDirection: "column", gap: "18px" }}>
           <nav aria-label="Breadcrumb" style={{ fontSize: "14px", color: "#9FB0C2", display: "flex", flexWrap: "wrap", gap: "8px" }}>

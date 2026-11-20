@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ContactCta from "@/components/ContactCta";
 import { branches, getBranch, formatPhone, directionsUrl, mapEmbedUrl } from "@/data/branches";
+import JsonLd from "@/components/JsonLd";
+import { absUrl, ORG_ID } from "@/lib/site";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -34,8 +36,47 @@ export default async function BranchPage({ params }: Params) {
   if (!b) notFound();
   const others = branches.filter((x) => x !== b);
 
+  const url = absUrl(`/branches/${b.slug}`);
+  const fullAddress = b.address.join(" ").replace(/\s+/g, " ").trim();
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": b.type === "Warehouse" ? "LocalBusiness" : "ElectronicsStore",
+        "@id": `${url}#business`,
+        name: b.slug === "magnifying-solutions" ? "Magnifying Solutions Private Limited" : `${b.name} — Magnifying Group`,
+        description: b.summary,
+        url,
+        image: absUrl(b.cover?.src ?? b.logo.src),
+        telephone: b.phones.map((p) => `+91-${p}`),
+        ...(b.email ? { email: b.email } : {}),
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: fullAddress.replace(/,?\s*Kota \(Raj\.\)\s*\d{6}$/, ""),
+          addressLocality: "Kota",
+          addressRegion: "Rajasthan",
+          postalCode: fullAddress.match(/\d{6}/)?.[0],
+          addressCountry: "IN",
+        },
+        ...(b.coords ? { geo: { "@type": "GeoCoordinates", latitude: b.coords.lat, longitude: b.coords.lng } } : {}),
+        hasMap: directionsUrl(b),
+        ...(b.brands?.length ? { brand: b.brands.map((name) => ({ "@type": "Brand", name })) } : {}),
+        parentOrganization: { "@id": ORG_ID },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: absUrl("/") },
+          { "@type": "ListItem", position: 2, name: "Branches", item: absUrl("/branches") },
+          { "@type": "ListItem", position: 3, name: b.name, item: url },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
+      <JsonLd data={schema} />
       <section style={{ background: "linear-gradient(100deg, rgba(11,25,44,0.97) 0%, rgba(11,25,44,0.9) 60%, rgba(11,25,44,0.8) 100%), #08111F", color: "#FFFFFF" }}>
         <div className="mg-px mg-pt mg-pb" style={{ maxWidth: "1240px", margin: "0 auto", padding: "clamp(40px, 5.81vw, 72px) 24px clamp(53px, 7.1vw, 88px)", boxSizing: "border-box", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "40px" }}>
         <div style={{ flex: "1 1 480px", minWidth: 0, display: "flex", flexDirection: "column", gap: "20px" }}>
