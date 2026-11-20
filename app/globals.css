@@ -869,3 +869,9 @@ dialog textarea:focus {
 @media (prefers-reduced-motion: reduce) {
   .mg-foot-chev { transition: none; }
 }
+
+/* Service-page solution feature blocks */
+@media (max-width: 640px) {
+  .mg-feature-media { min-height: 170px !important; padding: 22px !important; }
+  .mg-feature-media > span:first-child { width: 72px !important; height: 72px !important; border-radius: 20px !important; }
+}

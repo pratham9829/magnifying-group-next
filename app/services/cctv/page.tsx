@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
-import SolutionCover from "@/components/SolutionCover";
+import SolutionFeatures from "@/components/SolutionFeatures";
 
 export const metadata: Metadata = {
   title: "CCTV Surveillance Solutions — Magnifying Group",
@@ -68,52 +68,7 @@ export default function Page() {
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>
                 Our solutions
               </h2>
-              <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
-                <Link href="/solutions/ip-camera-systems" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="ip-camera-systems" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      IP Camera Systems
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/video-management-system" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="video-management-system" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Video Management System
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/access-control" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="access-control" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Access Control
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/elv-solutions" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="elv-solutions" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      ELV Solutions
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-              </div>
+              <SolutionFeatures slugs={["ip-camera-systems", "video-management-system", "access-control", "elv-solutions"]} />
             </div>
             <div style={{"display": "flex", "flexDirection": "column", "gap": "20px"}}>
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>

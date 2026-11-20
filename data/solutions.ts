@@ -41,8 +41,8 @@ export const solutions: Solution[] = [
     "slug": "access-control",
     "title": "Access Control",
     "subtitle": "Card, biometric and PIN access for doors, rooms and restricted areas.",
-    "metaTitle": "Access Control â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Access Control — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "CCTV Surveillance",
       "href": "/services/cctv"
@@ -68,7 +68,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted access control from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "ZKTeco",
@@ -111,8 +111,8 @@ export const solutions: Solution[] = [
     "slug": "amc-plans",
     "title": "AMC Plans",
     "subtitle": "Annual maintenance contracts with scheduled visits and on-call support.",
-    "metaTitle": "AMC Plans â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "AMC Plans — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Managed Network & AMC",
       "href": "/services/managed-network-amc"
@@ -138,7 +138,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "What we offer",
     "heading": "Packages built around your business.",
-    "lead": "Pick the option that fits today and scale up as you grow â€” we handle the setup, support and reporting.",
+    "lead": "Pick the option that fits today and scale up as you grow — we handle the setup, support and reporting.",
     "cards": [
       {
         "name": "Essential AMC",
@@ -157,7 +157,7 @@ export const solutions: Solution[] = [
       {
         "name": "Hospitality Priority AMC",
         "tagline": "Round-the-clock cover for hotels",
-        "description": "Faster on-site response, 24/7 phone support and scheduled audits for PMS servers, guest Wi-Fi, IPTV and CCTV â€” designed for properties that never close.",
+        "description": "Faster on-site response, 24/7 phone support and scheduled audits for PMS servers, guest Wi-Fi, IPTV and CCTV — designed for properties that never close.",
         "image": "/images/sol-amc-plans-3.jpg",
         "icon": "clock"
       }
@@ -181,8 +181,8 @@ export const solutions: Solution[] = [
     "slug": "backup-disaster-recovery",
     "title": "Backup & Disaster Recovery",
     "subtitle": "Automated backups and a tested plan to recover quickly.",
-    "metaTitle": "Backup & Disaster Recovery â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Backup & Disaster Recovery — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cloud Solutions",
       "href": "/services/cloud"
@@ -204,7 +204,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted backup & disaster recovery from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Veeam",
@@ -243,8 +243,8 @@ export const solutions: Solution[] = [
     "slug": "cloud-migration",
     "title": "Cloud Migration",
     "subtitle": "A planned, low-disruption move of your apps and data to the cloud.",
-    "metaTitle": "Cloud Migration â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Cloud Migration — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cloud Solutions",
       "href": "/services/cloud"
@@ -266,7 +266,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted cloud migration from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Microsoft Azure",
@@ -285,7 +285,7 @@ export const solutions: Solution[] = [
       {
         "name": "Google Cloud",
         "tagline": "Analytics and collaboration focus",
-        "description": "Strong data, analytics and Workspace integration â€” a good fit for teams that already run on Google tools.",
+        "description": "Strong data, analytics and Workspace integration — a good fit for teams that already run on Google tools.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Blade_Server_Chassis_Fujitsu_Primergy_1.jpg/960px-Blade_Server_Chassis_Fujitsu_Primergy_1.jpg",
         "logo": "/images/brands/google-cloud.svg"
       }
@@ -305,8 +305,8 @@ export const solutions: Solution[] = [
     "slug": "computer-systems",
     "title": "Computer Systems",
     "subtitle": "Desktops, laptops and workstations supplied, configured and deployed for your team.",
-    "metaTitle": "Computer Systems â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Computer Systems — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "IT Infrastructure",
       "href": "/services/it-infrastructure"
@@ -340,7 +340,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted computer systems from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Dell",
@@ -383,8 +383,8 @@ export const solutions: Solution[] = [
     "slug": "custom-software",
     "title": "Custom Software",
     "subtitle": "Software built around your own workflows and business needs.",
-    "metaTitle": "Custom Software â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Custom Software — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Software & Web Development",
       "href": "/services/software-web"
@@ -410,12 +410,12 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "What we offer",
     "heading": "Packages built around your business.",
-    "lead": "Pick the option that fits today and scale up as you grow â€” we handle the setup, support and reporting.",
+    "lead": "Pick the option that fits today and scale up as you grow — we handle the setup, support and reporting.",
     "cards": [
       {
         "name": "Hotel operations apps",
         "tagline": "Built around how your property works",
-        "description": "Housekeeping, maintenance, inventory and guest-request tools that connect to your PMS â€” replacing paper registers and WhatsApp groups.",
+        "description": "Housekeeping, maintenance, inventory and guest-request tools that connect to your PMS — replacing paper registers and WhatsApp groups.",
         "image": "/images/sol-custom-software-1.jpg",
         "icon": "hotel"
       },
@@ -453,8 +453,8 @@ export const solutions: Solution[] = [
     "slug": "display-projectors",
     "title": "Display & Projectors",
     "subtitle": "Commercial displays and projectors for lobbies, meeting rooms and banquets.",
-    "metaTitle": "Display & Projectors â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Display & Projectors — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "IT Infrastructure",
       "href": "/services/it-infrastructure"
@@ -488,7 +488,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted display & projectors from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Epson",
@@ -530,9 +530,9 @@ export const solutions: Solution[] = [
   {
     "slug": "elv-solutions",
     "title": "ELV Solutions",
-    "subtitle": "Extra-low-voltage systems â€” intercom, PA and more â€” integrated in one install.",
-    "metaTitle": "ELV Solutions â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "subtitle": "Extra-low-voltage systems — intercom, PA and more — integrated in one install.",
+    "metaTitle": "ELV Solutions — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "CCTV Surveillance",
       "href": "/services/cctv"
@@ -558,7 +558,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted elv solutions from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Honeywell",
@@ -577,7 +577,7 @@ export const solutions: Solution[] = [
       {
         "name": "Ahuja",
         "tagline": "Cost-effective PA solutions",
-        "description": "Amplifiers, ceiling speakers and paging systems made in India â€” a practical choice for restaurants, banquet halls and campuses.",
+        "description": "Amplifiers, ceiling speakers and paging systems made in India — a practical choice for restaurants, banquet halls and campuses.",
         "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Addressable_control_panel-_7000_series.jpg",
         "logo": "/images/brands/ahuja.png"
       }
@@ -601,8 +601,8 @@ export const solutions: Solution[] = [
     "slug": "email-collaboration",
     "title": "Email & Collaboration",
     "subtitle": "Business email, file sharing and collaboration tools set up for your team.",
-    "metaTitle": "Email & Collaboration â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Email & Collaboration — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cloud Solutions",
       "href": "/services/cloud"
@@ -624,7 +624,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted email & collaboration from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Microsoft 365",
@@ -636,14 +636,14 @@ export const solutions: Solution[] = [
       {
         "name": "Google Workspace",
         "tagline": "Simple, fast collaboration",
-        "description": "Gmail, Meet, Drive and Docs with real-time editing â€” great for teams who work from anywhere and on any device.",
+        "description": "Gmail, Meet, Drive and Docs with real-time editing — great for teams who work from anywhere and on any device.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Books%2C_pencils%2C_laptop%2C_and_iphone_on_a_desk_%28Unsplash%29.jpg/960px-Books%2C_pencils%2C_laptop%2C_and_iphone_on_a_desk_%28Unsplash%29.jpg",
         "logo": "/images/brands/google-workspace.svg"
       },
       {
         "name": "Zoho Workplace",
         "tagline": "Affordable suite built in India",
-        "description": "Mail, chat and documents at a lower cost, with data hosted in India â€” popular with SMEs and startups.",
+        "description": "Mail, chat and documents at a lower cost, with data hosted in India — popular with SMEs and startups.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Man_working_on_laptop_and_drinking_coffee_in_cafeteria.jpg/960px-Man_working_on_laptop_and_drinking_coffee_in_cafeteria.jpg",
         "logo": "/images/brands/zoho.png"
       }
@@ -663,8 +663,8 @@ export const solutions: Solution[] = [
     "slug": "email-security",
     "title": "Email Security",
     "subtitle": "Filtering and protection against phishing, spam and malicious attachments.",
-    "metaTitle": "Email Security â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Email Security — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cybersecurity (iSecure)",
       "href": "/services/cybersecurity"
@@ -690,7 +690,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted email security from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Proofpoint",
@@ -733,8 +733,8 @@ export const solutions: Solution[] = [
     "slug": "endpoint-protection",
     "title": "Endpoint Protection",
     "subtitle": "Antivirus and endpoint security for every computer and device.",
-    "metaTitle": "Endpoint Protection â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Endpoint Protection — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cybersecurity (iSecure)",
       "href": "/services/cybersecurity"
@@ -760,7 +760,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted endpoint protection from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Seqrite",
@@ -779,7 +779,7 @@ export const solutions: Solution[] = [
       {
         "name": "Trend Micro",
         "tagline": "Protection across devices and servers",
-        "description": "Endpoint, server and cloud-workload security from one console â€” a strong fit for mixed Windows and Linux estates.",
+        "description": "Endpoint, server and cloud-workload security from one console — a strong fit for mixed Windows and Linux estates.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Woman_working_on_her_laptop._External_hard_drive_plugged_into_the_laptop.jpg/960px-Woman_working_on_her_laptop._External_hard_drive_plugged_into_the_laptop.jpg",
         "logo": "/images/brands/trend-micro.svg"
       }
@@ -803,8 +803,8 @@ export const solutions: Solution[] = [
     "slug": "firewall-utm",
     "title": "Firewall & UTM",
     "subtitle": "Firewalls and unified threat management to secure your network edge.",
-    "metaTitle": "Firewall & UTM â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Firewall & UTM — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cybersecurity (iSecure)",
       "href": "/services/cybersecurity"
@@ -830,7 +830,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted firewall & utm from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Fortinet FortiGate",
@@ -873,8 +873,8 @@ export const solutions: Solution[] = [
     "slug": "guest-wi-fi",
     "title": "Guest Wi-Fi",
     "subtitle": "Seamless, secure Wi-Fi across rooms, lobby and outdoor areas.",
-    "metaTitle": "Guest Wi-Fi â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Guest Wi-Fi — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Hospitality Services",
       "href": "/services/hospitality"
@@ -896,7 +896,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted guest wi-fi from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Ruckus",
@@ -915,7 +915,7 @@ export const solutions: Solution[] = [
       {
         "name": "Ubiquiti UniFi",
         "tagline": "Great coverage at great value",
-        "description": "Indoor, outdoor and in-wall access points managed from one controller â€” a smart choice for budget hotels and campuses.",
+        "description": "Indoor, outdoor and in-wall access points managed from one controller — a smart choice for budget hotels and campuses.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lobby_of_The_Oberoi%2C_Bangalore.jpg/960px-Lobby_of_The_Oberoi%2C_Bangalore.jpg",
         "logo": "/images/brands/ubiquiti.svg"
       }
@@ -935,8 +935,8 @@ export const solutions: Solution[] = [
     "slug": "hosting-maintenance",
     "title": "Hosting & Maintenance",
     "subtitle": "Reliable hosting, updates and support for your website and apps.",
-    "metaTitle": "Hosting & Maintenance â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Hosting & Maintenance — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Software & Web Development",
       "href": "/services/software-web"
@@ -962,7 +962,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "What we offer",
     "heading": "Packages built around your business.",
-    "lead": "Pick the option that fits today and scale up as you grow â€” we handle the setup, support and reporting.",
+    "lead": "Pick the option that fits today and scale up as you grow — we handle the setup, support and reporting.",
     "cards": [
       {
         "name": "Managed cloud hosting",
@@ -974,7 +974,7 @@ export const solutions: Solution[] = [
       {
         "name": "Website care plans",
         "tagline": "Updates, fixes and small changes",
-        "description": "Monthly plugin and security updates, content edits and performance checks â€” your site stays fresh and safe without hiring in-house staff.",
+        "description": "Monthly plugin and security updates, content edits and performance checks — your site stays fresh and safe without hiring in-house staff.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cern_datacenter.jpg/960px-Cern_datacenter.jpg",
         "icon": "refresh"
       },
@@ -1005,8 +1005,8 @@ export const solutions: Solution[] = [
     "slug": "hotel-av-iptv",
     "title": "Hotel AV & IPTV",
     "subtitle": "In-room TV, IPTV and banquet AV that guests can use without help.",
-    "metaTitle": "Hotel AV & IPTV â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Hotel AV & IPTV — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Hospitality Services",
       "href": "/services/hospitality"
@@ -1028,7 +1028,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted hotel av & iptv from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Samsung Hospitality TV",
@@ -1067,8 +1067,8 @@ export const solutions: Solution[] = [
     "slug": "ip-camera-systems",
     "title": "IP Camera Systems",
     "subtitle": "High-definition IP cameras with remote mobile viewing.",
-    "metaTitle": "IP Camera Systems â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "IP Camera Systems — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "CCTV Surveillance",
       "href": "/services/cctv"
@@ -1094,7 +1094,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted ip camera systems from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Hikvision",
@@ -1137,8 +1137,8 @@ export const solutions: Solution[] = [
     "slug": "lan-wi-fi-networking",
     "title": "LAN & Wi-Fi Networking",
     "subtitle": "Wired and wireless networks designed for coverage, speed and stability.",
-    "metaTitle": "LAN & Wi-Fi Networking â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "LAN & Wi-Fi Networking — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Managed Network & AMC",
       "href": "/services/managed-network-amc"
@@ -1164,7 +1164,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted lan & wi-fi networking from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Cisco",
@@ -1183,7 +1183,7 @@ export const solutions: Solution[] = [
       {
         "name": "TP-Link Omada",
         "tagline": "Affordable managed networking",
-        "description": "PoE switches, gateways and access points managed from one controller â€” excellent value for small offices and hotels.",
+        "description": "PoE switches, gateways and access points managed from one controller — excellent value for small offices and hotels.",
         "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Wireless_access_point.jpg",
         "logo": "/images/brands/tp-link.svg"
       }
@@ -1207,8 +1207,8 @@ export const solutions: Solution[] = [
     "slug": "network-monitoring",
     "title": "Network Monitoring",
     "subtitle": "Proactive monitoring that spots issues before users notice.",
-    "metaTitle": "Network Monitoring â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Network Monitoring — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Managed Network & AMC",
       "href": "/services/managed-network-amc"
@@ -1234,7 +1234,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted network monitoring from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "PRTG",
@@ -1253,7 +1253,7 @@ export const solutions: Solution[] = [
       {
         "name": "Zabbix",
         "tagline": "Open-source, highly flexible",
-        "description": "Enterprise-grade monitoring without licence costs â€” ideal when you want custom checks across many sites.",
+        "description": "Enterprise-grade monitoring without licence costs — ideal when you want custom checks across many sites.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/NOC-Architel.jpg/960px-NOC-Architel.jpg",
         "logo": "/images/brands/zabbix.svg"
       }
@@ -1277,8 +1277,8 @@ export const solutions: Solution[] = [
     "slug": "pms-server-setup",
     "title": "PMS & Server Setup",
     "subtitle": "Servers and networking that keep your property management system running.",
-    "metaTitle": "PMS & Server Setup â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "PMS & Server Setup — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Hospitality Services",
       "href": "/services/hospitality"
@@ -1300,7 +1300,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted pms & server setup from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "IDS Next",
@@ -1339,8 +1339,8 @@ export const solutions: Solution[] = [
     "slug": "power-solutions-ups",
     "title": "Power Solutions (UPS)",
     "subtitle": "UPS and power backup that protect equipment from outages and surges.",
-    "metaTitle": "Power Solutions (UPS) â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Power Solutions (UPS) — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "IT Infrastructure",
       "href": "/services/it-infrastructure"
@@ -1374,7 +1374,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted power solutions (ups) from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "APC by Schneider Electric",
@@ -1417,8 +1417,8 @@ export const solutions: Solution[] = [
     "slug": "printers-scanners",
     "title": "Printers & Scanners",
     "subtitle": "Office and front-desk printing and scanning, set up and networked.",
-    "metaTitle": "Printers & Scanners â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Printers & Scanners — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "IT Infrastructure",
       "href": "/services/it-infrastructure"
@@ -1452,7 +1452,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted printers & scanners from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "HP",
@@ -1495,8 +1495,8 @@ export const solutions: Solution[] = [
     "slug": "security-audit",
     "title": "Security Audit",
     "subtitle": "A clear review of your security gaps, with prioritised fixes.",
-    "metaTitle": "Security Audit â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Security Audit — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Cybersecurity (iSecure)",
       "href": "/services/cybersecurity"
@@ -1522,7 +1522,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "What we offer",
     "heading": "Packages built around your business.",
-    "lead": "Pick the option that fits today and scale up as you grow â€” we handle the setup, support and reporting.",
+    "lead": "Pick the option that fits today and scale up as you grow — we handle the setup, support and reporting.",
     "cards": [
       {
         "name": "Vulnerability assessment",
@@ -1565,8 +1565,8 @@ export const solutions: Solution[] = [
     "slug": "seo-digital-marketing",
     "title": "SEO & Digital Marketing",
     "subtitle": "Search visibility and digital campaigns that grow your reach.",
-    "metaTitle": "SEO & Digital Marketing â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "SEO & Digital Marketing — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Software & Web Development",
       "href": "/services/software-web"
@@ -1592,7 +1592,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "What we offer",
     "heading": "Packages built around your business.",
-    "lead": "Pick the option that fits today and scale up as you grow â€” we handle the setup, support and reporting.",
+    "lead": "Pick the option that fits today and scale up as you grow — we handle the setup, support and reporting.",
     "cards": [
       {
         "name": "Search engine optimisation",
@@ -1635,8 +1635,8 @@ export const solutions: Solution[] = [
     "slug": "server-storage-backup",
     "title": "Server, Storage & Backup",
     "subtitle": "Servers, storage and backup systems that keep your data safe and your applications running.",
-    "metaTitle": "Server, Storage & Backup â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Server, Storage & Backup — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "IT Infrastructure",
       "href": "/services/it-infrastructure"
@@ -1670,7 +1670,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted server, storage & backup from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Dell PowerEdge",
@@ -1713,8 +1713,8 @@ export const solutions: Solution[] = [
     "slug": "structured-cabling",
     "title": "Structured Cabling",
     "subtitle": "Neat, labelled, standards-based cabling and rack work.",
-    "metaTitle": "Structured Cabling â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Structured Cabling — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Managed Network & AMC",
       "href": "/services/managed-network-amc"
@@ -1740,7 +1740,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted structured cabling from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "CommScope",
@@ -1783,8 +1783,8 @@ export const solutions: Solution[] = [
     "slug": "video-conferencing",
     "title": "Video Conferencing",
     "subtitle": "Meeting-room and boardroom video systems that connect in one click.",
-    "metaTitle": "Video Conferencing â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Video Conferencing — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "IT Infrastructure",
       "href": "/services/it-infrastructure"
@@ -1818,7 +1818,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted video conferencing from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Poly",
@@ -1861,8 +1861,8 @@ export const solutions: Solution[] = [
     "slug": "video-management-system",
     "title": "Video Management System",
     "subtitle": "Central software to view, record and search footage across sites.",
-    "metaTitle": "Video Management System â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Video Management System — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "CCTV Surveillance",
       "href": "/services/cctv"
@@ -1888,7 +1888,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "Brands we offer",
     "heading": "Trusted video management system from leading brands.",
-    "lead": "We supply, install and support each brand below â€” and help you pick the right fit for your property or office.",
+    "lead": "We supply, install and support each brand below — and help you pick the right fit for your property or office.",
     "cards": [
       {
         "name": "Milestone XProtect",
@@ -1931,8 +1931,8 @@ export const solutions: Solution[] = [
     "slug": "website-development",
     "title": "Website Development",
     "subtitle": "Fast, mobile-friendly websites built to bring in enquiries and bookings.",
-    "metaTitle": "Website Development â€” Magnifying Group",
-    "metaDescription": "Magnifying Group â€” IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
+    "metaTitle": "Website Development — Magnifying Group",
+    "metaDescription": "Magnifying Group — IT, security, cloud and hospitality technology solutions from Kota, Rajasthan, since 2013.",
     "parent": {
       "name": "Software & Web Development",
       "href": "/services/software-web"
@@ -1958,7 +1958,7 @@ export const solutions: Solution[] = [
     ],
     "eyebrow": "What we offer",
     "heading": "Packages built around your business.",
-    "lead": "Pick the option that fits today and scale up as you grow â€” we handle the setup, support and reporting.",
+    "lead": "Pick the option that fits today and scale up as you grow — we handle the setup, support and reporting.",
     "cards": [
       {
         "name": "WordPress",

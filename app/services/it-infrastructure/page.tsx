@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
-import SolutionCover from "@/components/SolutionCover";
+import SolutionFeatures from "@/components/SolutionFeatures";
 
 export const metadata: Metadata = {
   title: "IT Infrastructure Solutions — Magnifying Group",
@@ -68,74 +68,7 @@ export default function Page() {
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>
                 Our solutions
               </h2>
-              <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
-                <Link href="/solutions/server-storage-backup" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="server-storage-backup" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Server, Storage &amp; Backup
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/computer-systems" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="computer-systems" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Computer Systems
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/printers-scanners" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="printers-scanners" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Printers &amp; Scanners
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/video-conferencing" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="video-conferencing" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Video Conferencing
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/display-projectors" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="display-projectors" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Display &amp; Projectors
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/power-solutions-ups" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="power-solutions-ups" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Power Solutions (UPS)
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-              </div>
+              <SolutionFeatures slugs={["server-storage-backup", "computer-systems", "printers-scanners", "video-conferencing", "display-projectors", "power-solutions-ups"]} />
             </div>
             <div style={{"display": "flex", "flexDirection": "column", "gap": "20px"}}>
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>

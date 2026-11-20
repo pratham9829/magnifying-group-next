@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
-import SolutionCover from "@/components/SolutionCover";
+import SolutionFeatures from "@/components/SolutionFeatures";
 
 export const metadata: Metadata = {
   title: "Managed Network & AMC Services — Magnifying Group",
@@ -68,52 +68,7 @@ export default function Page() {
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>
                 Our solutions
               </h2>
-              <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
-                <Link href="/solutions/lan-wi-fi-networking" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="lan-wi-fi-networking" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      LAN &amp; Wi-Fi Networking
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/structured-cabling" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="structured-cabling" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Structured Cabling
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/network-monitoring" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="network-monitoring" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Network Monitoring
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/amc-plans" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="amc-plans" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      AMC Plans
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-              </div>
+              <SolutionFeatures slugs={["lan-wi-fi-networking", "structured-cabling", "network-monitoring", "amc-plans"]} />
             </div>
             <div style={{"display": "flex", "flexDirection": "column", "gap": "20px"}}>
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>

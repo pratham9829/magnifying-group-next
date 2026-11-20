@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
-import SolutionCover from "@/components/SolutionCover";
+import SolutionFeatures from "@/components/SolutionFeatures";
 
 export const metadata: Metadata = {
   title: "Cybersecurity Solutions (iSecure) — Magnifying Group",
@@ -68,52 +68,7 @@ export default function Page() {
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>
                 Our solutions
               </h2>
-              <div className="mg-snap" style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", "gap": "16px"}}>
-                <Link href="/solutions/firewall-utm" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="firewall-utm" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Firewall &amp; UTM
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/endpoint-protection" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="endpoint-protection" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Endpoint Protection
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/email-security" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="email-security" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Email Security
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-                <Link href="/solutions/security-audit" style={{"background": "#08111F", "color": "#FFFFFF", "textDecoration": "none", "borderRadius": "16px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-                  <SolutionCover slug="security-audit" />
-                  <div style={{"padding": "20px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-                    <span style={{"fontFamily": "'Space Grotesk', sans-serif", "fontWeight": "600", "fontSize": "19px", "lineHeight": "1.25"}}>
-                      Security Audit
-                    </span>
-                    <span style={{"color": "#5CB0E9", "fontWeight": "600", "fontSize": "14px"}}>
-                      Explore →
-                    </span>
-                  </div>
-                </Link>
-              </div>
+              <SolutionFeatures slugs={["firewall-utm", "endpoint-protection", "email-security", "security-audit"]} />
             </div>
             <div style={{"display": "flex", "flexDirection": "column", "gap": "20px"}}>
               <h2 className="mg-h2" style={{"margin": "0", "fontFamily": "'Space Grotesk', sans-serif", "fontSize": "34px", "letterSpacing": "-0.02em"}}>
