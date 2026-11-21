@@ -33,8 +33,8 @@ const departments: Department[] = [
     ],
   },
   {
-    title: "CCTV",
-    blurb: "Surveillance installation and support",
+    title: "CCTV Technical Support",
+    blurb: "CCTV installation, troubleshooting and technical support",
     contacts: [
       { phone: "7374006423" },
       { phone: "7374006424" },
@@ -46,12 +46,12 @@ const departments: Department[] = [
     title: "Marketing/Sales",
     blurb: "New projects, quotes and sales",
     email: "sales@magnifyinggroup.com",
-    contacts: [
-      { phone: "7374006427", role: "IT" },
-      { phone: "7374006428", role: "IT" },
-      { phone: "7374006429", role: "CCTV" },
-      { phone: "7374006435", role: "Sales" },
-    ],
+    contacts: [{ phone: "7374006433" }, { phone: "7374006437" }],
+  },
+  {
+    title: "IT",
+    blurb: "IT products, networking and IT projects",
+    contacts: [{ phone: "7374006435" }],
   },
   {
     title: "Hardware Service",
@@ -66,19 +66,19 @@ const departments: Department[] = [
     contacts: [{ phone: "7374006434" }],
   },
   {
-    title: "Replacement",
-    blurb: "Product replacement and warranty claims",
-    contacts: [{ phone: "7374006430" }],
+    title: "Service/Replacement",
+    blurb: "Product service, replacement and warranty claims",
+    contacts: [],
   },
   {
     title: "Payment Follow-up",
     blurb: "Payment status and follow-up calls",
-    contacts: [{ phone: "7374006437" }],
+    contacts: [],
   },
   {
     title: "Logistics & Transportation",
     blurb: "Deliveries, dispatch and pickups",
-    contacts: [{ phone: "7374006438" }, { phone: "7374006439" }],
+    contacts: [{ phone: "7374006439" }],
   },
 ];
 
@@ -251,6 +251,11 @@ export default function Page() {
                     </a>
                   ) : null}
                 </header>
+                {dept.contacts.length === 0 ? (
+                  <p style={{"margin": "0", "minHeight": "44px", "display": "flex", "alignItems": "center", "fontSize": "15px", "color": "#9FB0C2"}}>
+                    Number coming soon
+                  </p>
+                ) : null}
                 <ul style={{"listStyle": "none", "margin": "0", "padding": "0", "display": "flex", "flexDirection": "column", "gap": "12px"}}>
                   {dept.contacts.map((c) => (
                     <li key={c.phone} style={{"display": "flex", "justifyContent": "space-between", "alignItems": "center", "gap": "12px", "flexWrap": "wrap"}}>
